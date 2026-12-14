@@ -11,12 +11,16 @@ from flask_limiter.util import get_remote_address
 from werkzeug.security import check_password_hash
 from apscheduler.schedulers.background import BackgroundScheduler
 from apscheduler.triggers.cron import CronTrigger
+from sqlalchemy import text
 
 # Importamos los modelos y funciones de BD
 from config.database import db, User, LayoutConfig, VicidialConfig, init_db_and_admins
 
 # IMPORTANTE: Importamos las nuevas funciones del extractor
 from core.extractor import ejecutar_extraccion_hites, tarea_recolector_nocturno, tarea_inyector_semanal
+
+# NUEVO: Importamos el componente independiente para llamadas reales de Vicidial Admin
+from core.extractor_llamadas import tarea_recolector_llamadas, asegurar_tablas_llamadas, engine as engine_llamadas
 
 app = Flask(__name__)
 
@@ -91,16 +95,20 @@ def orquestador_maestro(cliente, dia_inicio_ciclo=5, tipo_extraccion='semanal'):
 
     print(f"📅 [ORQUESTADOR] Rango de extracción definitivo: {fecha_inicio} al {fecha_fin}")
     
-    # Enviar al Recolector a buscar los datos a Vicidial
+    # 1. Enviar al Recolector a buscar los datos al CRM
     exito_rec, msg_rec = tarea_recolector_nocturno(start_date=fecha_inicio, end_date=fecha_fin)
     
     if not exito_rec:
         print(f"❌ [ORQUESTADOR] Operación abortada. Falló la recolección: {msg_rec}")
         return False
+
+    # 2. Descargar duración real de llamadas desde Vicidial Admin (no aborta el flujo si falla)
+    exito_llam, msg_llam = tarea_recolector_llamadas(start_date=fecha_inicio, end_date=fecha_fin)
+    print(f"📞 [ORQUESTADOR] Recolector de llamadas: {msg_llam}")
         
     print(f"✅ [ORQUESTADOR] Recolección consolidada con éxito. Levantando Inyector FTP...")
     
-    # Si la recolección fue exitosa, inyectar el consolidado al FTP
+    # 3. Si la recolección fue exitosa, inyectar el consolidado al FTP
     # Al ser el automático, le pasamos la fecha de fin (hoy) como referencia
     exito_iny = tarea_inyector_semanal(cliente, fecha_lote=fecha_fin)
     
@@ -293,11 +301,15 @@ def ejecutar_rescate():
             
             print(f"🔄 [MINERO] Extrayendo y procesando día: {dia_str}")
             
-            # 1. Va a buscar los datos a Vicidial
+            # 1. Va a buscar los datos al CRM
             exito_rec, msg_rec = tarea_recolector_nocturno(start_date=dia_str, end_date=dia_str)
             
             if exito_rec:
-                # 2. Si encontró datos, los inyecta. 
+                # 2. Descarga las llamadas reales de ese día desde Vicidial Admin
+                exito_llam, msg_llam = tarea_recolector_llamadas(start_date=dia_str, end_date=dia_str)
+                print(f"📞 [MINERO] Llamadas día {dia_str}: {msg_llam}")
+
+                # 3. Si encontró datos, los inyecta. 
                 # Le pasamos "fecha_lote" para que viaje en el tiempo y cree la carpeta del mes correcto
                 tarea_inyector_semanal(cliente, fecha_lote=dia_str)
             else:
@@ -413,7 +425,7 @@ def guardar_layout(cliente):
         }), 500
 
 # ==========================================
-# RUTAS: CREDENCIALES DE VICIDIAL
+# RUTAS: CREDENCIALES DE VICIDIAL (CRM)
 # ==========================================
 
 @app.route('/api/config/vicidial', methods=['GET'])
@@ -457,6 +469,54 @@ def save_vicidial_config():
         return jsonify({"success": False, "message": f"Error BD: {str(e)}"}), 500
 
 # ==========================================
+# RUTAS: CREDENCIALES DE VICIDIAL ADMIN (LLAMADAS REALES)
+# ==========================================
+
+@app.route('/api/config/vicidial-admin', methods=['GET'])
+@login_required
+def get_vicidial_admin_config():
+    asegurar_tablas_llamadas()
+    try:
+        with engine_llamadas.connect() as conn:
+            res = conn.execute(text("SELECT url, username, password FROM vicidial_admin_configs LIMIT 1")).fetchone()
+            if res:
+                return jsonify({
+                    "success": True,
+                    "url": res[0],
+                    "username": res[1],
+                    "password": res[2]
+                }), 200
+        return jsonify({
+            "success": True,
+            "url": "https://vicieffectiva.telexpress.cl/vici_admin/call_report_export.php",
+            "username": "",
+            "password": ""
+        }), 200
+    except Exception as e:
+        return jsonify({"success": False, "message": f"Error BD: {str(e)}"}), 500
+
+@app.route('/api/config/vicidial-admin/guardar', methods=['POST'])
+@login_required
+def save_vicidial_admin_config():
+    asegurar_tablas_llamadas()
+    data = request.get_json()
+    url = data.get('url', '').strip()
+    username = data.get('username', '').strip()
+    password = data.get('password', '').strip()
+    try:
+        with engine_llamadas.begin() as conn:
+            conn.execute(text("DELETE FROM vicidial_admin_configs"))
+            conn.execute(
+                text("INSERT INTO vicidial_admin_configs (url, username, password) VALUES (:u, :usr, :pwd)"),
+                {"u": url, "usr": username, "pwd": password}
+            )
+        print("💾 Credenciales de Vicidial Admin guardadas exitosamente.")
+        return jsonify({"success": True, "message": "Credenciales de Vicidial Admin guardadas."}), 200
+    except Exception as e:
+        print(f"❌ Error al guardar credenciales de Vicidial Admin: {str(e)}")
+        return jsonify({"success": False, "message": f"Error BD: {str(e)}"}), 500
+
+# ==========================================
 # RUTA: DESCARGAR ARCHIVO INYECTADO
 # ==========================================
 
@@ -486,6 +546,7 @@ def descargar_ultimo(cliente):
 # ==========================================
 
 with app.app_context():
+    asegurar_tablas_llamadas()
     actualizar_cronogramas()
 
 if not scheduler.running:

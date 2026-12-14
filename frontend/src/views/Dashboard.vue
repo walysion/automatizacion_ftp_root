@@ -53,9 +53,10 @@ onUnmounted(() => {
 // ESTADOS DE COLLAPSE (Para encoger tarjetas)
 // ==========================================
 const showRobot = ref(true);
-const showManuales = ref(true); // Nueva tarjeta de herramientas manuales
-const showVicidial = ref(false); // La cerramos por defecto para ahorrar espacio
-const showSFTP = ref(false); // La cerramos por defecto
+const showManuales = ref(true);
+const showVicidial = ref(false);
+const showVicidialAdmin = ref(false); // NUEVO: Tarjeta Vicidial Admin
+const showSFTP = ref(false);
 const showMotorSQL = ref(true);
 
 // ==========================================
@@ -128,7 +129,6 @@ const ejecutarRescateVicidial = async () => {
     resultadoMensaje.value = '';
     
     try {
-        // Llamaremos a una nueva ruta en app.py diseñada para bucles
         const respuesta = await axios.post('/api/robot/rescate', {
             cliente: mandanteActivo.value,
             fecha_inicio: rescateInicio.value,
@@ -156,7 +156,6 @@ const generarConsolidadoHistorico = async () => {
 
     exportando.value = true;
     try {
-        // Llamaremos a una nueva ruta GET en app.py que exporta desde Postgres directo
         const response = await axios.get(`/api/exportar-historico/${mandanteActivo.value}`, {
             params: {
                 inicio: exportInicio.value,
@@ -185,7 +184,7 @@ const generarConsolidadoHistorico = async () => {
 const mandanteActivo = ref('hites');
 
 const prefijoCampana = ref('HIT');
-const consultaSQL = ref(`SELECT * FROM gestiones;`); // Default simple
+const consultaSQL = ref(`SELECT * FROM gestiones;`);
 
 const diasSeleccionados = ref(['fri']);
 
@@ -200,9 +199,19 @@ const configuracionSFTP = ref({
 const guardandoLayout = ref(false);
 const mensajeLayout = ref('');
 
+// Credenciales CRM
 const viciConfig = ref({ url: '', username: '', password: '' });
 const guardandoVici = ref(false);
 const mensajeVici = ref('');
+
+// NUEVO: Credenciales Vicidial Admin (Duración Real)
+const viciAdminConfig = ref({
+    url: 'https://vicieffectiva.telexpress.cl/vici_admin/call_report_export.php',
+    username: '',
+    password: ''
+});
+const guardandoViciAdmin = ref(false);
+const mensajeViciAdmin = ref('');
 
 const cargarConfiguraciones = async () => {
     mensajeLayout.value = ''; 
@@ -246,6 +255,13 @@ const cargarConfiguraciones = async () => {
             viciConfig.value.url = respuestaVici.data.url;
             viciConfig.value.username = respuestaVici.data.username;
             viciConfig.value.password = respuestaVici.data.password;
+        }
+
+        const respuestaViciAdmin = await axios.get('/api/config/vicidial-admin');
+        if (respuestaViciAdmin.data.success) {
+            viciAdminConfig.value.url = respuestaViciAdmin.data.url;
+            viciAdminConfig.value.username = respuestaViciAdmin.data.username;
+            viciAdminConfig.value.password = respuestaViciAdmin.data.password;
         }
     } catch (error) {
         console.error("Error al cargar configuraciones:", error);
@@ -297,6 +313,20 @@ const guardarVicidial = async () => {
     } finally {
         guardandoVici.value = false;
         setTimeout(() => { mensajeVici.value = '' }, 4000);
+    }
+};
+
+const guardarVicidialAdmin = async () => {
+    guardandoViciAdmin.value = true;
+    mensajeViciAdmin.value = '';
+    try {
+        await axios.post('/api/config/vicidial-admin/guardar', viciAdminConfig.value);
+        mensajeViciAdmin.value = `✅ Credenciales de Vicidial Admin guardadas.`;
+    } catch (error) {
+        mensajeViciAdmin.value = '❌ Error al guardar credenciales.';
+    } finally {
+        guardandoViciAdmin.value = false;
+        setTimeout(() => { mensajeViciAdmin.value = '' }, 4000);
     }
 };
 </script>
@@ -365,7 +395,7 @@ const guardarVicidial = async () => {
                 </div>
             </div>
 
-            <!-- NUEVA TARJETA 1.5: HERRAMIENTAS MANUALES AVANZADAS -->
+            <!-- TARJETA 1.5: HERRAMIENTAS MANUALES AVANZADAS -->
             <div style="background: white; padding: 25px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 4px solid #ffc107;">
                 <h3 @click="showManuales = !showManuales" style="margin-top: 0; color: #212529; border-bottom: 2px solid #e9ecef; padding-bottom: 10px; cursor: pointer; display: flex; justify-content: space-between;">
                     🛠️ Herramientas Manuales <span>{{ showManuales ? '🔼' : '🔽' }}</span>
@@ -394,7 +424,7 @@ const guardarVicidial = async () => {
                             :disabled="rescatando || ejecutando"
                             style="width: 100%; padding: 10px; background: #ffca2c; color: #000; border: none; border-radius: 4px; font-weight: bold; cursor: pointer;"
                         >
-                            {{ rescatando ? '⏳ Extrañendo datos...' : 'Forzar Extracción Vicidial' }}
+                            {{ rescatando ? '⏳ Extrayendo datos...' : 'Forzar Extracción Vicidial' }}
                         </button>
                     </div>
 
@@ -426,10 +456,10 @@ const guardarVicidial = async () => {
                 </div>
             </div>
 
-            <!-- TARJETA 2: CREDENCIALES VICIDIAL (Colapsada por defecto para ahorrar espacio visual) -->
+            <!-- TARJETA 2: CREDENCIALES VICIDIAL (CRM) -->
             <div style="background: white; padding: 25px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
                 <h3 @click="showVicidial = !showVicidial" style="margin-top: 0; color: #212529; border-bottom: 2px solid #e9ecef; padding-bottom: 10px; cursor: pointer; display: flex; justify-content: space-between;">
-                    🔐 Accesos Vicidial <span>{{ showVicidial ? '🔼' : '🔽' }}</span>
+                    🔐 Accesos Vicidial (CRM) <span>{{ showVicidial ? '🔼' : '🔽' }}</span>
                 </h3>
                 
                 <div v-show="showVicidial">
@@ -447,7 +477,7 @@ const guardarVicidial = async () => {
                         :disabled="guardandoVici" 
                         style="width: 100%; padding: 10px; background: #0dcaf0; color: #000; border: none; border-radius: 4px; font-weight: bold; cursor: pointer;"
                     >
-                        {{ guardandoVici ? 'Guardando...' : 'Guardar Credenciales' }}
+                        {{ guardandoVici ? 'Guardando...' : 'Guardar Credenciales CRM' }}
                     </button>
                     <div v-if="mensajeVici" style="margin-top: 10px; text-align: center; font-weight: bold; padding: 8px; background: #d1e7dd; color: #0f5132; border-radius: 4px; font-size: 13px;">
                         {{ mensajeVici }}
@@ -455,7 +485,40 @@ const guardarVicidial = async () => {
                 </div>
             </div>
 
-            <!-- TARJETA 3: CONFIGURACIÓN SFTP (Colapsada por defecto) -->
+            <!-- NUEVA TARJETA 2.5: CREDENCIALES VICIDIAL ADMIN (LLAMADAS REALES) -->
+            <div style="background: white; padding: 25px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); border-left: 4px solid #6f42c1;">
+                <h3 @click="showVicidialAdmin = !showVicidialAdmin" style="margin-top: 0; color: #212529; border-bottom: 2px solid #e9ecef; padding-bottom: 10px; cursor: pointer; display: flex; justify-content: space-between;">
+                    📞 Accesos Vicidial Admin (Duración) <span>{{ showVicidialAdmin ? '🔼' : '🔽' }}</span>
+                </h3>
+                
+                <div v-show="showVicidialAdmin">
+                    <p style="font-size: 12px; color: #6c757d; margin-top: 0; margin-bottom: 12px;">
+                        Credenciales del portal administrativo de Vicidial para descargar el <strong>Export Calls Report</strong> con la duración real de cada llamada.
+                    </p>
+
+                    <label style="font-size: 13px; font-weight: bold; color: #666; display: block; margin-bottom: 5px;">URL Export Calls Report:</label>
+                    <input type="text" v-model="viciAdminConfig.url" placeholder="https://vicieffectiva.telexpress.cl/vici_admin/call_report_export.php" style="width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box;" />
+
+                    <label style="font-size: 13px; font-weight: bold; color: #666; display: block; margin-bottom: 5px;">Usuario Admin:</label>
+                    <input type="text" v-model="viciAdminConfig.username" style="width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box;" />
+
+                    <label style="font-size: 13px; font-weight: bold; color: #666; display: block; margin-bottom: 5px;">Contraseña Admin:</label>
+                    <input type="password" v-model="viciAdminConfig.password" style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box;" />
+
+                    <button 
+                        @click="guardarVicidialAdmin" 
+                        :disabled="guardandoViciAdmin" 
+                        style="width: 100%; padding: 10px; background: #6f42c1; color: white; border: none; border-radius: 4px; font-weight: bold; cursor: pointer;"
+                    >
+                        {{ guardandoViciAdmin ? 'Guardando...' : 'Guardar Credenciales Admin' }}
+                    </button>
+                    <div v-if="mensajeViciAdmin" style="margin-top: 10px; text-align: center; font-weight: bold; padding: 8px; background: #d1e7dd; color: #0f5132; border-radius: 4px; font-size: 13px;">
+                        {{ mensajeViciAdmin }}
+                    </div>
+                </div>
+            </div>
+
+            <!-- TARJETA 3: CONFIGURACIÓN SFTP -->
             <div style="background: white; padding: 25px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
                 <h3 @click="showSFTP = !showSFTP" style="margin-top: 0; color: #212529; border-bottom: 2px solid #e9ecef; padding-bottom: 10px; cursor: pointer; display: flex; justify-content: space-between;">
                     🕒 Configuración y Horario <span>{{ showSFTP ? '🔼' : '🔽' }}</span>

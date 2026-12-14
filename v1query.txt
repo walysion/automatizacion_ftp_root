@@ -1,0 +1,671 @@
+SELECT
+    LEFT(COALESCE(rut_cliente, ''), 8) AS "Rut sin digito",
+
+    CASE LEFT(COALESCE(cod_gestion, ''), 2)
+        WHEN 'AC' THEN 'Gestion inbound (atencion clientes)'
+        WHEN 'BT' THEN 'Gestion Bot'
+        WHEN 'DS' THEN 'Gestion Discador'
+        WHEN 'EM' THEN 'Gestion Mail'
+        WHEN 'HL' THEN 'Gestion Ejecutivo'
+        WHEN 'SM' THEN 'Gestion SMS'
+        WHEN 'SW' THEN 'Gestion Whatsapp'
+        ELSE LEFT(COALESCE(cod_gestion, ''), 2)
+    END AS "codigo de accion",
+    
+    CASE 
+        WHEN cod_gestion = 'ACPY' THEN 'YA PAGO'
+        WHEN cod_gestion = 'ACRC' THEN 'RECLAMO SERNAC , AURIS U OTRO'
+        WHEN cod_gestion = 'ACPP' THEN 'PROMESA DE PAGO'
+        WHEN cod_gestion = 'ACCE' THEN 'CESANTE'
+        WHEN cod_gestion = 'ACCV' THEN 'CÉDULA VENCIDA'
+        WHEN cod_gestion = 'ACDR' THEN 'DESCONOCE REPACTACION'
+        WHEN cod_gestion = 'ACDP' THEN 'DIFICULTAD PAGO'
+        WHEN cod_gestion = 'ACND' THEN 'NO RECONOCE DEUDA'
+        WHEN cod_gestion = 'ACSC' THEN 'SIN COMPROMISO DE PAGO'
+        WHEN cod_gestion = 'ACST' THEN 'SEGURO EN TRAMITE'
+        WHEN cod_gestion = 'ACAU' THEN 'AUDITORIA'
+        WHEN cod_gestion = 'ACRT' THEN 'REPACTACION TELEFONICA'
+        WHEN cod_gestion = 'BTPP' THEN 'PROMESA DE PAGO'
+        WHEN cod_gestion = 'BTCD' THEN 'CONTACTO DIRECTO'
+        WHEN cod_gestion = 'HLYP' THEN 'YA PAGO'
+        WHEN cod_gestion = 'HLRT' THEN 'REPACTACION TELEFONICA'
+        WHEN cod_gestion = 'HLPP' THEN 'PROMESA DE PAGO'
+        WHEN cod_gestion = 'HLCE' THEN 'CESANTE'
+        WHEN cod_gestion = 'HLAD' THEN 'ACEPTA DESFASE'
+        WHEN cod_gestion = 'HLCF' THEN 'CUOTA FACIL'
+        WHEN cod_gestion = 'HLCV' THEN 'CÉDULA VENCIDA'
+        WHEN cod_gestion = 'HLDR' THEN 'DESCONOCE REPACTACION'
+        WHEN cod_gestion = 'HLDP' THEN 'DIFICULTAD PAGO'
+        WHEN cod_gestion = 'HLND' THEN 'NO RECONOCE DEUDA'
+        WHEN cod_gestion = 'HLSC' THEN 'SIN COMPROMISO DE PAGO'
+        WHEN cod_gestion = 'HLST' THEN 'SEGURO EN TRAMITE'
+        WHEN cod_gestion = 'SWPP' THEN 'PROMESA DE PAGO'
+        WHEN cod_gestion = 'SWSC' THEN 'SIN COMPROMISO DE PAGO'
+        WHEN cod_gestion = 'SWYP' THEN 'YA PAGO'
+        WHEN cod_gestion = 'ACFL' THEN 'FALLECIDO'
+        WHEN cod_gestion = 'ACVL' THEN 'VOLVER  A LLAMAR'
+        WHEN cod_gestion = 'HLFL' THEN 'FALLECIDO'
+        WHEN cod_gestion = 'HLVL' THEN 'VOLVER  A LLAMAR'
+        WHEN cod_gestion = 'ACCG' THEN 'COLGO'
+        WHEN cod_gestion = 'ACMS' THEN 'MENSAJE TERCEROS'
+        WHEN cod_gestion = 'ACCM' THEN 'CONTESTA MENOR'
+        WHEN cod_gestion = 'ACFN' THEN 'FONO NO CORRESPONDE'
+        WHEN cod_gestion = 'ACMB' THEN 'MENSAJE BUZON DE VOZ'
+        WHEN cod_gestion = 'ACBU' THEN 'BUZON DE VOZ'
+        WHEN cod_gestion = 'ACOC' THEN 'OCUPADO'
+        WHEN cod_gestion = 'ACFS' THEN 'FUERA DE SERVICIO'
+        WHEN cod_gestion = 'ACNC' THEN 'NO CONTESTAN'
+        WHEN cod_gestion = 'BTCG' THEN 'COLGO'
+        WHEN cod_gestion = 'BTER' THEN 'ERROR VALIDACION RUT'
+        WHEN cod_gestion = 'BTDP' THEN 'DIFICULTAD PAGO'
+        WHEN cod_gestion = 'BTBU' THEN 'BUZON DE VOZ'
+        WHEN cod_gestion = 'BTMB' THEN 'MENSAJE BUZÓN DE VOZ'
+        WHEN cod_gestion = 'BTYP' THEN 'YA PAGO'
+        WHEN cod_gestion = 'BTMS' THEN 'MENSAJE'
+        WHEN cod_gestion = 'BTNC' THEN 'NO CONTESTAN'
+        WHEN cod_gestion = 'BTFN' THEN 'FONO NO CORRESPONDE'
+        WHEN cod_gestion = 'BTDG' THEN 'DERIVADO A GESTOR TELEFÓNICO'
+        WHEN cod_gestion = 'DSFS' THEN 'FUERA DE SERVICIO'
+        WHEN cod_gestion = 'DSBU' THEN 'BUZON DE VOZ'
+        WHEN cod_gestion = 'DSNC' THEN 'NO CONTESTAN'
+        WHEN cod_gestion = 'DSOC' THEN 'OCUPADO'
+        WHEN cod_gestion = 'DSMB' THEN 'MENSAJE BUZON DE VOZ'
+        WHEN cod_gestion = 'EMME' THEN 'MAIL ENTREGADO'
+        WHEN cod_gestion = 'EMLU' THEN 'LECTURA ?NICA'
+        WHEN cod_gestion = 'EMRE' THEN 'REBOTES'
+        WHEN cod_gestion = 'HLFC' THEN 'FALLA CELULAR'
+        WHEN cod_gestion = 'HLIT' THEN 'INTERMITENCIA'
+        WHEN cod_gestion = 'HLCG' THEN 'COLGO'
+        WHEN cod_gestion = 'HLMS' THEN 'MENSAJE TERCEROS'
+        WHEN cod_gestion = 'HLCM' THEN 'CONTESTA MENOR'
+        WHEN cod_gestion = 'HLFN' THEN 'FONO NO CORRESPONDE'
+        WHEN cod_gestion = 'HLMB' THEN 'MENSAJE BUZON DE VOZ'
+        WHEN cod_gestion = 'HLBU' THEN 'BUZON DE VOZ'
+        WHEN cod_gestion = 'HLOC' THEN 'OCUPADO'
+        WHEN cod_gestion = 'HLLE' THEN 'LLAMADA EN ESPERA'
+        WHEN cod_gestion = 'HLAU' THEN 'AUDITORIA'
+        WHEN cod_gestion = 'HLFS' THEN 'FUERA DE SERVICIO'
+        WHEN cod_gestion = 'HLNC' THEN 'NO CONTESTAN'
+        WHEN cod_gestion = 'SMSE' THEN 'SMS ENTREGADO'
+        WHEN cod_gestion = 'SMSN' THEN 'SMS NO ENTREGADO'
+        WHEN cod_gestion = 'SWST' THEN 'SEGURO EN TRAMITE'
+        WHEN cod_gestion = 'SWDC' THEN 'DESCONOCE COMPRA'
+        WHEN cod_gestion = 'SWSN' THEN 'SMS NO ENTREGADO '
+        WHEN cod_gestion = 'SWSE' THEN 'SMS ENTREGADO (NO INTERACTUA EN WHATSAPP)'
+        WHEN cod_gestion = 'SWFN' THEN 'FONO NO CORRESPONDE'
+        WHEN cod_gestion = 'SWDP' THEN 'DIFICULTAD PAGO'
+        ELSE RIGHT(COALESCE(cod_gestion, ''), 2)
+    END AS "codigo de resultado",
+
+    RIGHT(COALESCE(telefono, ''), 9) AS "telefono contacto",
+    
+    'EFFECTIVA' AS "empresa",
+    
+    LEFT(COALESCE(gestor, ''), 10) AS "gestor",
+    
+    TO_CHAR(fecha::timestamp, 'DD-MM-YYYY') AS "fecha gestion",
+    TO_CHAR(fecha::timestamp, 'HH24:MI:SS') AS "hora gestion",
+    
+    LEFT(
+        REPLACE(
+            REPLACE(
+                REPLACE(
+                    REPLACE(
+                        REPLACE(
+                            REPLACE(
+                                REPLACE(COALESCE(glosa, ''), 'Ã“', 'O'),
+                            'Ã¡', 'a'),
+                        'Ã©', 'e'),
+                    'Ã-', 'i'),
+                'Ã³', 'o'),
+            'Ã±', 'n'),
+        ',', ' '),
+    150) AS "comentario",
+    
+    '' AS "mail contacto (solo si corresponde)",
+    
+    'tributario' AS "segmento",
+    
+    CASE 
+        WHEN cod_gestion = 'ACPY' THEN 'CD'
+        WHEN cod_gestion = 'ACRC' THEN 'CD'
+        WHEN cod_gestion = 'ACPP' THEN 'CD'
+        WHEN cod_gestion = 'ACCE' THEN 'CD'
+        WHEN cod_gestion = 'ACCV' THEN 'CD'
+        WHEN cod_gestion = 'ACDR' THEN 'CD'
+        WHEN cod_gestion = 'ACDP' THEN 'CD'
+        WHEN cod_gestion = 'ACND' THEN 'CD'
+        WHEN cod_gestion = 'ACSC' THEN 'CD'
+        WHEN cod_gestion = 'ACST' THEN 'CD'
+        WHEN cod_gestion = 'ACAU' THEN 'CD'
+        WHEN cod_gestion = 'ACRT' THEN 'CD'
+        WHEN cod_gestion = 'BTPP' THEN 'CD'
+        WHEN cod_gestion = 'BTCD' THEN 'CD'
+        WHEN cod_gestion = 'HLYP' THEN 'CD'
+        WHEN cod_gestion = 'HLRT' THEN 'CD'
+        WHEN cod_gestion = 'HLPP' THEN 'CD'
+        WHEN cod_gestion = 'HLCE' THEN 'CD'
+        WHEN cod_gestion = 'HLAD' THEN 'CD'
+        WHEN cod_gestion = 'HLCF' THEN 'CD'
+        WHEN cod_gestion = 'HLCV' THEN 'CD'
+        WHEN cod_gestion = 'HLDR' THEN 'CD'
+        WHEN cod_gestion = 'HLDP' THEN 'CD'
+        WHEN cod_gestion = 'HLND' THEN 'CD'
+        WHEN cod_gestion = 'HLSC' THEN 'CD'
+        WHEN cod_gestion = 'HLST' THEN 'CD'
+        WHEN cod_gestion = 'SWPP' THEN 'CD'
+        WHEN cod_gestion = 'SWSC' THEN 'CD'
+        WHEN cod_gestion = 'SWYP' THEN 'CD'
+        WHEN cod_gestion = 'ACFL' THEN 'CI'
+        WHEN cod_gestion = 'ACVL' THEN 'CI'
+        WHEN cod_gestion = 'HLFL' THEN 'CI'
+        WHEN cod_gestion = 'HLVL' THEN 'CI'
+        WHEN cod_gestion = 'ACCG' THEN 'SC'
+        WHEN cod_gestion = 'ACMS' THEN 'SC'
+        WHEN cod_gestion = 'ACCM' THEN 'SC'
+        WHEN cod_gestion = 'ACFN' THEN 'SC'
+        WHEN cod_gestion = 'ACMB' THEN 'SC'
+        WHEN cod_gestion = 'ACBU' THEN 'SC'
+        WHEN cod_gestion = 'ACOC' THEN 'SC'
+        WHEN cod_gestion = 'ACFS' THEN 'SC'
+        WHEN cod_gestion = 'ACNC' THEN 'SC'
+        WHEN cod_gestion = 'BTCG' THEN 'SC'
+        WHEN cod_gestion = 'BTER' THEN 'SC'
+        WHEN cod_gestion = 'BTDP' THEN 'SC'
+        WHEN cod_gestion = 'BTBU' THEN 'SC'
+        WHEN cod_gestion = 'BTMB' THEN 'SC'
+        WHEN cod_gestion = 'BTYP' THEN 'SC'
+        WHEN cod_gestion = 'BTMS' THEN 'SC'
+        WHEN cod_gestion = 'BTNC' THEN 'SC'
+        WHEN cod_gestion = 'BTFN' THEN 'SC'
+        WHEN cod_gestion = 'BTDG' THEN 'SC'
+        WHEN cod_gestion = 'DSFS' THEN 'SC'
+        WHEN cod_gestion = 'DSBU' THEN 'SC'
+        WHEN cod_gestion = 'DSNC' THEN 'SC'
+        WHEN cod_gestion = 'DSOC' THEN 'SC'
+        WHEN cod_gestion = 'DSMB' THEN 'SC'
+        WHEN cod_gestion = 'EMME' THEN 'SC'
+        WHEN cod_gestion = 'EMLU' THEN 'SC'
+        WHEN cod_gestion = 'EMRE' THEN 'SC'
+        WHEN cod_gestion = 'HLFC' THEN 'SC'
+        WHEN cod_gestion = 'HLIT' THEN 'SC'
+        WHEN cod_gestion = 'HLCG' THEN 'SC'
+        WHEN cod_gestion = 'HLMS' THEN 'CI'
+        WHEN cod_gestion = 'HLCM' THEN 'SC'
+        WHEN cod_gestion = 'HLFN' THEN 'SC'
+        WHEN cod_gestion = 'HLMB' THEN 'SC'
+        WHEN cod_gestion = 'HLBU' THEN 'SC'
+        WHEN cod_gestion = 'HLOC' THEN 'SC'
+        WHEN cod_gestion = 'HLLE' THEN 'SC'
+        WHEN cod_gestion = 'HLAU' THEN 'SC'
+        WHEN cod_gestion = 'HLFS' THEN 'SC'
+        WHEN cod_gestion = 'HLNC' THEN 'SC'
+        WHEN cod_gestion = 'SMSE' THEN 'SC'
+        WHEN cod_gestion = 'SMSN' THEN 'SC'
+        WHEN cod_gestion = 'SWST' THEN 'SC'
+        WHEN cod_gestion = 'SWDC' THEN 'SC'
+        WHEN cod_gestion = 'SWSN' THEN 'SC'
+        WHEN cod_gestion = 'SWSE' THEN 'SC'
+        WHEN cod_gestion = 'SWFN' THEN 'SC'
+        WHEN cod_gestion = 'SWDP' THEN 'SC'
+        ELSE ''
+    END AS "Tipo contacto",
+    
+    CASE 
+        WHEN cod_gestion = 'ACPY' THEN '00:03:00'
+        WHEN cod_gestion = 'ACRC' THEN '00:03:00'
+        WHEN cod_gestion = 'ACPP' THEN '00:03:00'
+        WHEN cod_gestion = 'ACCE' THEN '00:03:00'
+        WHEN cod_gestion = 'ACCV' THEN '00:03:00'
+        WHEN cod_gestion = 'ACDR' THEN '00:03:00'
+        WHEN cod_gestion = 'ACDP' THEN '00:03:00'
+        WHEN cod_gestion = 'ACND' THEN '00:03:00'
+        WHEN cod_gestion = 'ACSC' THEN '00:03:00'
+        WHEN cod_gestion = 'ACST' THEN '00:03:00'
+        WHEN cod_gestion = 'ACAU' THEN '00:03:00'
+        WHEN cod_gestion = 'ACRT' THEN '00:03:00'
+        WHEN cod_gestion = 'BTPP' THEN '00:03:00'
+        WHEN cod_gestion = 'BTCD' THEN '00:03:00'
+        WHEN cod_gestion = 'HLYP' THEN '00:03:00'
+        WHEN cod_gestion = 'HLRT' THEN '00:03:00'
+        WHEN cod_gestion = 'HLPP' THEN '00:03:00'
+        WHEN cod_gestion = 'HLCE' THEN '00:03:00'
+        WHEN cod_gestion = 'HLAD' THEN '00:03:00'
+        WHEN cod_gestion = 'HLCF' THEN '00:03:00'
+        WHEN cod_gestion = 'HLCV' THEN '00:03:00'
+        WHEN cod_gestion = 'HLDR' THEN '00:03:00'
+        WHEN cod_gestion = 'HLDP' THEN '00:03:00'
+        WHEN cod_gestion = 'HLND' THEN '00:03:00'
+        WHEN cod_gestion = 'HLSC' THEN '00:03:00'
+        WHEN cod_gestion = 'HLST' THEN '00:03:00'
+        WHEN cod_gestion = 'SWPP' THEN '00:03:00'
+        WHEN cod_gestion = 'SWSC' THEN '00:03:00'
+        WHEN cod_gestion = 'SWYP' THEN '00:03:00'
+        WHEN cod_gestion = 'ACFL' THEN '00:01:00'
+        WHEN cod_gestion = 'ACVL' THEN '00:01:00'
+        WHEN cod_gestion = 'HLFL' THEN '00:01:00'
+        WHEN cod_gestion = 'HLVL' THEN '00:01:00'
+        WHEN cod_gestion = 'ACCG' THEN '00:00:10'
+        WHEN cod_gestion = 'ACMS' THEN '00:00:10'
+        WHEN cod_gestion = 'ACCM' THEN '00:00:10'
+        WHEN cod_gestion = 'ACFN' THEN '00:00:10'
+        WHEN cod_gestion = 'ACMB' THEN '00:00:10'
+        WHEN cod_gestion = 'ACBU' THEN '00:00:10'
+        WHEN cod_gestion = 'ACOC' THEN '00:00:10'
+        WHEN cod_gestion = 'ACFS' THEN '00:00:10'
+        WHEN cod_gestion = 'ACNC' THEN '00:00:10'
+        WHEN cod_gestion = 'BTCG' THEN '00:00:10'
+        WHEN cod_gestion = 'BTER' THEN '00:00:10'
+        WHEN cod_gestion = 'BTDP' THEN '00:00:10'
+        WHEN cod_gestion = 'BTBU' THEN '00:00:10'
+        WHEN cod_gestion = 'BTMB' THEN '00:00:10'
+        WHEN cod_gestion = 'BTYP' THEN '00:00:10'
+        WHEN cod_gestion = 'BTMS' THEN '00:00:10'
+        WHEN cod_gestion = 'BTNC' THEN '00:00:10'
+        WHEN cod_gestion = 'BTFN' THEN '00:00:10'
+        WHEN cod_gestion = 'BTDG' THEN '00:00:10'
+        WHEN cod_gestion = 'DSFS' THEN '00:00:10'
+        WHEN cod_gestion = 'DSBU' THEN '00:00:10'
+        WHEN cod_gestion = 'DSNC' THEN '00:00:10'
+        WHEN cod_gestion = 'DSOC' THEN '00:00:10'
+        WHEN cod_gestion = 'DSMB' THEN '00:00:10'
+        WHEN cod_gestion = 'EMME' THEN '00:00:10'
+        WHEN cod_gestion = 'EMLU' THEN '00:00:10'
+        WHEN cod_gestion = 'EMRE' THEN '00:00:10'
+        WHEN cod_gestion = 'HLFC' THEN '00:00:10'
+        WHEN cod_gestion = 'HLIT' THEN '00:00:10'
+        WHEN cod_gestion = 'HLCG' THEN '00:00:10'
+        WHEN cod_gestion = 'HLMS' THEN '00:00:10'
+        WHEN cod_gestion = 'HLCM' THEN '00:00:10'
+        WHEN cod_gestion = 'HLFN' THEN '00:00:10'
+        WHEN cod_gestion = 'HLMB' THEN '00:00:10'
+        WHEN cod_gestion = 'HLBU' THEN '00:00:10'
+        WHEN cod_gestion = 'HLOC' THEN '00:00:10'
+        WHEN cod_gestion = 'HLLE' THEN '00:00:10'
+        WHEN cod_gestion = 'HLAU' THEN '00:00:10'
+        WHEN cod_gestion = 'HLFS' THEN '00:00:10'
+        WHEN cod_gestion = 'HLNC' THEN '00:00:10'
+        WHEN cod_gestion = 'SMSE' THEN '00:00:10'
+        WHEN cod_gestion = 'SMSN' THEN '00:00:10'
+        WHEN cod_gestion = 'SWST' THEN '00:00:10'
+        WHEN cod_gestion = 'SWDC' THEN '00:00:10'
+        WHEN cod_gestion = 'SWSN' THEN '00:00:10'
+        WHEN cod_gestion = 'SWSE' THEN '00:00:10'
+        WHEN cod_gestion = 'SWFN' THEN '00:00:10'
+        WHEN cod_gestion = 'SWDP' THEN '00:00:10'
+        ELSE '00:00:10'
+    END AS "duracion llamada"
+FROM gestiones
+WHERE rut_cliente IS NOT NULL 
+AND TRIM(rut_cliente) <> '';
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+SELECT
+    LEFT(COALESCE(rut_cliente, ''), 8) AS "Rut sin digito",
+
+    CASE LEFT(COALESCE(cod_gestion, ''), 2)
+        WHEN 'AC' THEN 'Gestion inbound (atencion clientes)'
+        WHEN 'BT' THEN 'Gestion Bot'
+        WHEN 'DS' THEN 'Gestion Discador'
+        WHEN 'EM' THEN 'Gestion Mail'
+        WHEN 'HL' THEN 'Gestion Ejecutivo'
+        WHEN 'SM' THEN 'Gestion SMS'
+        WHEN 'SW' THEN 'Gestion Whatsapp'
+        ELSE LEFT(COALESCE(cod_gestion, ''), 2)
+    END AS "codigo de accion",
+    
+    CASE 
+        WHEN cod_gestion = 'ACPY' THEN 'YA PAGO'
+        WHEN cod_gestion = 'ACRC' THEN 'RECLAMO SERNAC , AURIS U OTRO'
+        WHEN cod_gestion = 'ACPP' THEN 'PROMESA DE PAGO'
+        WHEN cod_gestion = 'ACCE' THEN 'CESANTE'
+        WHEN cod_gestion = 'ACCV' THEN 'CÉDULA VENCIDA'
+        WHEN cod_gestion = 'ACDR' THEN 'DESCONOCE REPACTACION'
+        WHEN cod_gestion = 'ACDP' THEN 'DIFICULTAD PAGO'
+        WHEN cod_gestion = 'ACND' THEN 'NO RECONOCE DEUDA'
+        WHEN cod_gestion = 'ACSC' THEN 'SIN COMPROMISO DE PAGO'
+        WHEN cod_gestion = 'ACST' THEN 'SEGURO EN TRAMITE'
+        WHEN cod_gestion = 'ACAU' THEN 'AUDITORIA'
+        WHEN cod_gestion = 'ACRT' THEN 'REPACTACION TELEFONICA'
+        WHEN cod_gestion = 'BTPP' THEN 'PROMESA DE PAGO'
+        WHEN cod_gestion = 'BTCD' THEN 'CONTACTO DIRECTO'
+        WHEN cod_gestion = 'HLYP' THEN 'YA PAGO'
+        WHEN cod_gestion = 'HLRT' THEN 'REPACTACION TELEFONICA'
+        WHEN cod_gestion = 'HLPP' THEN 'PROMESA DE PAGO'
+        WHEN cod_gestion = 'HLCE' THEN 'CESANTE'
+        WHEN cod_gestion = 'HLAD' THEN 'ACEPTA DESFASE'
+        WHEN cod_gestion = 'HLCF' THEN 'CUOTA FACIL'
+        WHEN cod_gestion = 'HLCV' THEN 'CÉDULA VENCIDA'
+        WHEN cod_gestion = 'HLDR' THEN 'DESCONOCE REPACTACION'
+        WHEN cod_gestion = 'HLDP' THEN 'DIFICULTAD PAGO'
+        WHEN cod_gestion = 'HLND' THEN 'NO RECONOCE DEUDA'
+        WHEN cod_gestion = 'HLSC' THEN 'SIN COMPROMISO DE PAGO'
+        WHEN cod_gestion = 'HLST' THEN 'SEGURO EN TRAMITE'
+        WHEN cod_gestion = 'SWPP' THEN 'PROMESA DE PAGO'
+        WHEN cod_gestion = 'SWSC' THEN 'SIN COMPROMISO DE PAGO'
+        WHEN cod_gestion = 'SWYP' THEN 'YA PAGO'
+        WHEN cod_gestion = 'ACFL' THEN 'FALLECIDO'
+        WHEN cod_gestion = 'ACVL' THEN 'VOLVER A LLAMAR'
+        WHEN cod_gestion = 'HLFL' THEN 'FALLECIDO'
+        WHEN cod_gestion = 'HLVL' THEN 'VOLVER A LLAMAR'
+        WHEN cod_gestion = 'ACCG' THEN 'COLGO'
+        WHEN cod_gestion = 'ACMS' THEN 'MENSAJE TERCERO'
+        WHEN cod_gestion = 'ACCM' THEN 'CONTESTA MENOR'
+        WHEN cod_gestion = 'ACFN' THEN 'FONO NO CORRESPONDE'
+        WHEN cod_gestion = 'ACMB' THEN 'MENSAJE BUZON DE VOZ'
+        WHEN cod_gestion = 'ACBU' THEN 'BUZON DE VOZ'
+        WHEN cod_gestion = 'ACOC' THEN 'OCUPADO'
+        WHEN cod_gestion = 'ACFS' THEN 'FUERA DE SERVICIO'
+        WHEN cod_gestion = 'ACNC' THEN 'NO CONTESTA'
+        WHEN cod_gestion = 'BTCG' THEN 'COLGO'
+        WHEN cod_gestion = 'BTER' THEN 'ERROR VALIDACION RUT'
+        WHEN cod_gestion = 'BTDP' THEN 'DIFICULTAD PAGO'
+        WHEN cod_gestion = 'BTBU' THEN 'BUZON DE VOZ'
+        WHEN cod_gestion = 'BTMB' THEN 'MENSAJE BUZÓN DE VOZ'
+        WHEN cod_gestion = 'BTYP' THEN 'YA PAGO'
+        WHEN cod_gestion = 'BTMS' THEN 'MENSAJE'
+        WHEN cod_gestion = 'BTNC' THEN 'NO CONTESTA'
+        WHEN cod_gestion = 'BTFN' THEN 'FONO NO CORRESPONDE'
+        WHEN cod_gestion = 'BTDG' THEN 'DERIVADO A GESTOR TELEFÓNICO'
+        WHEN cod_gestion = 'DSFS' THEN 'FUERA DE SERVICIO'
+        WHEN cod_gestion = 'DSBU' THEN 'BUZON DE VOZ'
+        WHEN cod_gestion = 'DSNC' THEN 'NO CONTESTA'
+        WHEN cod_gestion = 'DSOC' THEN 'OCUPADO'
+        WHEN cod_gestion = 'DSMB' THEN 'MENSAJE BUZON DE VOZ'
+        WHEN cod_gestion = 'EMME' THEN 'MAIL ENTREGADO'
+        WHEN cod_gestion = 'EMLU' THEN 'LECTURA ?NICA'
+        WHEN cod_gestion = 'EMRE' THEN 'REBOTES'
+        WHEN cod_gestion = 'HLFC' THEN 'FALLA CELULAR'
+        WHEN cod_gestion = 'HLIT' THEN 'INTERMITENCIA'
+        WHEN cod_gestion = 'HLCG' THEN 'COLGO'
+        WHEN cod_gestion = 'HLMS' THEN 'MENSAJE TERCERO'
+        WHEN cod_gestion = 'HLCM' THEN 'CONTESTA MENOR'
+        WHEN cod_gestion = 'HLFN' THEN 'FONO NO CORRESPONDE'
+        WHEN cod_gestion = 'HLMB' THEN 'MENSAJE BUZON DE VOZ'
+        WHEN cod_gestion = 'HLBU' THEN 'BUZON DE VOZ'
+        WHEN cod_gestion = 'HLOC' THEN 'OCUPADO'
+        WHEN cod_gestion = 'HLLE' THEN 'LLAMADA EN ESPERA'
+        WHEN cod_gestion = 'HLAU' THEN 'AUDITORIA'
+        WHEN cod_gestion = 'HLFS' THEN 'FUERA DE SERVICIO'
+        WHEN cod_gestion = 'HLNC' THEN 'NO CONTESTAN'
+        WHEN cod_gestion = 'SMSE' THEN 'SMS ENTREGADO'
+        WHEN cod_gestion = 'SMSN' THEN 'SMS NO ENTREGADO'
+        WHEN cod_gestion = 'SWST' THEN 'SEGURO EN TRAMITE'
+        WHEN cod_gestion = 'SWDC' THEN 'DESCONOCE COMPRA'
+        WHEN cod_gestion = 'SWSN' THEN 'SMS NO ENTREGADO '
+        WHEN cod_gestion = 'SWSE' THEN 'SMS ENTREGADO (NO INTERACTUA EN WHATSAPP)'
+        WHEN cod_gestion = 'SWFN' THEN 'FONO NO CORRESPONDE'
+        WHEN cod_gestion = 'SWDP' THEN 'DIFICULTAD PAGO'
+        ELSE RIGHT(COALESCE(cod_gestion, ''), 2)
+    END AS "codigo de resultado",
+
+    LPAD(RIGHT(COALESCE(telefono, ''), 9), 9, '0') AS "telefono contacto",
+    
+    'EFFECTIVA' AS "empresa",
+    
+    LEFT(COALESCE(gestor, ''), 10) AS "gestor",
+    
+    TO_CHAR(fecha::timestamp, 'DD-MM-YYYY') AS "fecha gestion",
+    TO_CHAR(fecha::timestamp, 'HH24:MI:SS') AS "hora gestion",
+    
+    LEFT(
+        REPLACE(
+            REPLACE(
+                REPLACE(
+                    REPLACE(
+                        REPLACE(
+                            REPLACE(
+                                REPLACE(COALESCE(glosa, ''), 'Ã“', 'O'),
+                            'Ã¡', 'a'),
+                        'Ã©', 'e'),
+                    'Ã-', 'i'),
+                'Ã³', 'o'),
+            'Ã±', 'n'),
+        ',', ' '),
+    150) AS "comentario",
+    
+    '' AS "mail contacto (solo si corresponde)",
+    
+    'tributario' AS "segmento",
+    
+    CASE 
+        WHEN cod_gestion = 'ACPY' THEN 'CD'
+        WHEN cod_gestion = 'ACRC' THEN 'CD'
+        WHEN cod_gestion = 'ACPP' THEN 'CD'
+        WHEN cod_gestion = 'ACCE' THEN 'CD'
+        WHEN cod_gestion = 'ACCV' THEN 'CD'
+        WHEN cod_gestion = 'ACDR' THEN 'CD'
+        WHEN cod_gestion = 'ACDP' THEN 'CD'
+        WHEN cod_gestion = 'ACND' THEN 'CD'
+        WHEN cod_gestion = 'ACSC' THEN 'CD'
+        WHEN cod_gestion = 'ACST' THEN 'CD'
+        WHEN cod_gestion = 'ACAU' THEN 'CD'
+        WHEN cod_gestion = 'ACRT' THEN 'CD'
+        WHEN cod_gestion = 'BTPP' THEN 'CD'
+        WHEN cod_gestion = 'BTCD' THEN 'CD'
+        WHEN cod_gestion = 'HLYP' THEN 'CD'
+        WHEN cod_gestion = 'HLRT' THEN 'CD'
+        WHEN cod_gestion = 'HLPP' THEN 'CD'
+        WHEN cod_gestion = 'HLCE' THEN 'CD'
+        WHEN cod_gestion = 'HLAD' THEN 'CD'
+        WHEN cod_gestion = 'HLCF' THEN 'CD'
+        WHEN cod_gestion = 'HLCV' THEN 'CD'
+        WHEN cod_gestion = 'HLDR' THEN 'CD'
+        WHEN cod_gestion = 'HLDP' THEN 'CD'
+        WHEN cod_gestion = 'HLND' THEN 'CD'
+        WHEN cod_gestion = 'HLSC' THEN 'CD'
+        WHEN cod_gestion = 'HLST' THEN 'CD'
+        WHEN cod_gestion = 'SWPP' THEN 'CD'
+        WHEN cod_gestion = 'SWSC' THEN 'CD'
+        WHEN cod_gestion = 'SWYP' THEN 'CD'
+        WHEN cod_gestion = 'ACFL' THEN 'CI'
+        WHEN cod_gestion = 'ACVL' THEN 'CI'
+        WHEN cod_gestion = 'HLFL' THEN 'CI'
+        WHEN cod_gestion = 'HLVL' THEN 'CI'
+        WHEN cod_gestion = 'ACCG' THEN 'SC'
+        WHEN cod_gestion = 'ACMS' THEN 'SC'
+        WHEN cod_gestion = 'ACCM' THEN 'SC'
+        WHEN cod_gestion = 'ACFN' THEN 'SC'
+        WHEN cod_gestion = 'ACMB' THEN 'SC'
+        WHEN cod_gestion = 'ACBU' THEN 'SC'
+        WHEN cod_gestion = 'ACOC' THEN 'SC'
+        WHEN cod_gestion = 'ACFS' THEN 'SC'
+        WHEN cod_gestion = 'ACNC' THEN 'SC'
+        WHEN cod_gestion = 'BTCG' THEN 'SC'
+        WHEN cod_gestion = 'BTER' THEN 'SC'
+        WHEN cod_gestion = 'BTDP' THEN 'SC'
+        WHEN cod_gestion = 'BTBU' THEN 'SC'
+        WHEN cod_gestion = 'BTMB' THEN 'SC'
+        WHEN cod_gestion = 'BTYP' THEN 'SC'
+        WHEN cod_gestion = 'BTMS' THEN 'SC'
+        WHEN cod_gestion = 'BTNC' THEN 'SC'
+        WHEN cod_gestion = 'BTFN' THEN 'SC'
+        WHEN cod_gestion = 'BTDG' THEN 'SC'
+        WHEN cod_gestion = 'DSFS' THEN 'SC'
+        WHEN cod_gestion = 'DSBU' THEN 'SC'
+        WHEN cod_gestion = 'DSNC' THEN 'SC'
+        WHEN cod_gestion = 'DSOC' THEN 'SC'
+        WHEN cod_gestion = 'DSMB' THEN 'SC'
+        WHEN cod_gestion = 'EMME' THEN 'SC'
+        WHEN cod_gestion = 'EMLU' THEN 'SC'
+        WHEN cod_gestion = 'EMRE' THEN 'SC'
+        WHEN cod_gestion = 'HLFC' THEN 'SC'
+        WHEN cod_gestion = 'HLIT' THEN 'SC'
+        WHEN cod_gestion = 'HLCG' THEN 'SC'
+        WHEN cod_gestion = 'HLMS' THEN 'CI'
+        WHEN cod_gestion = 'HLCM' THEN 'SC'
+        WHEN cod_gestion = 'HLFN' THEN 'SC'
+        WHEN cod_gestion = 'HLMB' THEN 'SC'
+        WHEN cod_gestion = 'HLBU' THEN 'SC'
+        WHEN cod_gestion = 'HLOC' THEN 'SC'
+        WHEN cod_gestion = 'HLLE' THEN 'SC'
+        WHEN cod_gestion = 'HLAU' THEN 'SC'
+        WHEN cod_gestion = 'HLFS' THEN 'SC'
+        WHEN cod_gestion = 'HLNC' THEN 'SC'
+        WHEN cod_gestion = 'SMSE' THEN 'SC'
+        WHEN cod_gestion = 'SMSN' THEN 'SC'
+        WHEN cod_gestion = 'SWST' THEN 'SC'
+        WHEN cod_gestion = 'SWDC' THEN 'SC'
+        WHEN cod_gestion = 'SWSN' THEN 'SC'
+        WHEN cod_gestion = 'SWSE' THEN 'SC'
+        WHEN cod_gestion = 'SWFN' THEN 'SC'
+        WHEN cod_gestion = 'SWDP' THEN 'SC'
+        ELSE ''
+    END AS "Tipo contacto",
+    
+    CASE 
+        WHEN cod_gestion = 'ACPY' THEN '00:03:00'
+        WHEN cod_gestion = 'ACRC' THEN '00:03:00'
+        WHEN cod_gestion = 'ACPP' THEN '00:03:00'
+        WHEN cod_gestion = 'ACCE' THEN '00:03:00'
+        WHEN cod_gestion = 'ACCV' THEN '00:03:00'
+        WHEN cod_gestion = 'ACDR' THEN '00:03:00'
+        WHEN cod_gestion = 'ACDP' THEN '00:03:00'
+        WHEN cod_gestion = 'ACND' THEN '00:03:00'
+        WHEN cod_gestion = 'ACSC' THEN '00:03:00'
+        WHEN cod_gestion = 'ACST' THEN '00:03:00'
+        WHEN cod_gestion = 'ACAU' THEN '00:03:00'
+        WHEN cod_gestion = 'ACRT' THEN '00:03:00'
+        WHEN cod_gestion = 'BTPP' THEN '00:03:00'
+        WHEN cod_gestion = 'BTCD' THEN '00:03:00'
+        WHEN cod_gestion = 'HLYP' THEN '00:03:00'
+        WHEN cod_gestion = 'HLRT' THEN '00:03:00'
+        WHEN cod_gestion = 'HLPP' THEN '00:03:00'
+        WHEN cod_gestion = 'HLCE' THEN '00:03:00'
+        WHEN cod_gestion = 'HLAD' THEN '00:03:00'
+        WHEN cod_gestion = 'HLCF' THEN '00:03:00'
+        WHEN cod_gestion = 'HLCV' THEN '00:03:00'
+        WHEN cod_gestion = 'HLDR' THEN '00:03:00'
+        WHEN cod_gestion = 'HLDP' THEN '00:03:00'
+        WHEN cod_gestion = 'HLND' THEN '00:03:00'
+        WHEN cod_gestion = 'HLSC' THEN '00:03:00'
+        WHEN cod_gestion = 'HLST' THEN '00:03:00'
+        WHEN cod_gestion = 'SWPP' THEN '00:03:00'
+        WHEN cod_gestion = 'SWSC' THEN '00:03:00'
+        WHEN cod_gestion = 'SWYP' THEN '00:03:00'
+        WHEN cod_gestion = 'ACFL' THEN '00:01:00'
+        WHEN cod_gestion = 'ACVL' THEN '00:01:00'
+        WHEN cod_gestion = 'HLFL' THEN '00:01:00'
+        WHEN cod_gestion = 'HLVL' THEN '00:01:00'
+        WHEN cod_gestion = 'ACCG' THEN '00:00:10'
+        WHEN cod_gestion = 'ACMS' THEN '00:00:10'
+        WHEN cod_gestion = 'ACCM' THEN '00:00:10'
+        WHEN cod_gestion = 'ACFN' THEN '00:00:10'
+        WHEN cod_gestion = 'ACMB' THEN '00:00:10'
+        WHEN cod_gestion = 'ACBU' THEN '00:00:10'
+        WHEN cod_gestion = 'ACOC' THEN '00:00:10'
+        WHEN cod_gestion = 'ACFS' THEN '00:00:10'
+        WHEN cod_gestion = 'ACNC' THEN '00:00:10'
+        WHEN cod_gestion = 'BTCG' THEN '00:00:10'
+        WHEN cod_gestion = 'BTER' THEN '00:00:10'
+        WHEN cod_gestion = 'BTDP' THEN '00:00:10'
+        WHEN cod_gestion = 'BTBU' THEN '00:00:10'
+        WHEN cod_gestion = 'BTMB' THEN '00:00:10'
+        WHEN cod_gestion = 'BTYP' THEN '00:00:10'
+        WHEN cod_gestion = 'BTMS' THEN '00:00:10'
+        WHEN cod_gestion = 'BTNC' THEN '00:00:10'
+        WHEN cod_gestion = 'BTFN' THEN '00:00:10'
+        WHEN cod_gestion = 'BTDG' THEN '00:00:10'
+        WHEN cod_gestion = 'DSFS' THEN '00:00:10'
+        WHEN cod_gestion = 'DSBU' THEN '00:00:10'
+        WHEN cod_gestion = 'DSNC' THEN '00:00:10'
+        WHEN cod_gestion = 'DSOC' THEN '00:00:10'
+        WHEN cod_gestion = 'DSMB' THEN '00:00:10'
+        WHEN cod_gestion = 'EMME' THEN '00:00:10'
+        WHEN cod_gestion = 'EMLU' THEN '00:00:10'
+        WHEN cod_gestion = 'EMRE' THEN '00:00:10'
+        WHEN cod_gestion = 'HLFC' THEN '00:00:10'
+        WHEN cod_gestion = 'HLIT' THEN '00:00:10'
+        WHEN cod_gestion = 'HLCG' THEN '00:00:10'
+        WHEN cod_gestion = 'HLMS' THEN '00:00:10'
+        WHEN cod_gestion = 'HLCM' THEN '00:00:10'
+        WHEN cod_gestion = 'HLFN' THEN '00:00:10'
+        WHEN cod_gestion = 'HLMB' THEN '00:00:10'
+        WHEN cod_gestion = 'HLBU' THEN '00:00:10'
+        WHEN cod_gestion = 'HLOC' THEN '00:00:10'
+        WHEN cod_gestion = 'HLLE' THEN '00:00:10'
+        WHEN cod_gestion = 'HLAU' THEN '00:00:10'
+        WHEN cod_gestion = 'HLFS' THEN '00:00:10'
+        WHEN cod_gestion = 'HLNC' THEN '00:00:10'
+        WHEN cod_gestion = 'SMSE' THEN '00:00:10'
+        WHEN cod_gestion = 'SMSN' THEN '00:00:10'
+        WHEN cod_gestion = 'SWST' THEN '00:00:10'
+        WHEN cod_gestion = 'SWDC' THEN '00:00:10'
+        WHEN cod_gestion = 'SWSN' THEN '00:00:10'
+        WHEN cod_gestion = 'SWSE' THEN '00:00:10'
+        WHEN cod_gestion = 'SWFN' THEN '00:00:10'
+        WHEN cod_gestion = 'SWDP' THEN '00:00:10'
+        ELSE '00:00:10'
+    END AS "duracion llamada"
+FROM gestiones
+WHERE rut_cliente IS NOT NULL 
+AND TRIM(rut_cliente) <> '';

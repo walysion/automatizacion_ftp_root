@@ -5324,3 +5324,1203 @@ WHERE LEFT(campaign, 3) = 'HIT') AS subquery WHERE campaign LIKE 'HIT%%%%']
 2026-10-14 21:00:34,579 | INFO | [chan 0] sftp session closed.
 2026-10-14 21:00:34,579 | INFO | ✅ ¡Inyección FTP exitosa para hites (18366 registros)!
 2026-10-14 21:00:34,582 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-10-15 21:00:00 -03)" executed successfully
+2026-10-15 21:00:00,012 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-10-16 21:00:00 -03)" (scheduled at 2026-10-15 21:00:00-03:00)
+2026-10-15 21:00:00,014 | INFO | Iniciando RECOLECTOR para 1 días (2026-10-15 al 2026-10-15)...
+2026-10-15 21:00:00,260 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-10-15 21:00:02,395 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-10-15 21:00:06,846 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-10-15 21:00:06,846 | INFO | Sesión iniciada correctamente.
+2026-10-15 21:00:06,846 | INFO | Descargando datos crudos: Día 2026-10-15
+2026-10-15 21:00:27,156 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-10-15.png
+2026-10-15 21:00:27,156 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-10-15 21:00:28,763 | INFO | Día 2026-10-15 guardado en RAW BD (25,197 filas).
+2026-10-15 21:00:28,763 | INFO | Recolector finalizado. 25197 filas procesadas en 28.75s.
+2026-10-15 21:00:28,824 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-10-15 21:00:28,824 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-10-15
+2026-10-15 21:00:28,825 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-10-15 hasta 2026-10-15
+2026-10-15 21:00:28,825 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-10-15 21:00:29,095 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/10_2026...
+2026-10-15 21:00:29,327 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-10-15 21:00:29,950 | INFO | Authentication (password) successful!
+2026-10-15 21:00:30,637 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-10-15 21:00:33,642 | INFO | [chan 0] sftp session closed.
+2026-10-15 21:00:33,642 | INFO | ✅ ¡Inyección FTP exitosa para hites (17397 registros)!
+2026-10-15 21:00:33,644 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-10-16 21:00:00 -03)" executed successfully
+2026-10-16 21:00:00,001 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-10-17 21:00:00 -03)" (scheduled at 2026-10-16 21:00:00-03:00)
+2026-10-16 21:00:00,003 | INFO | Iniciando RECOLECTOR para 1 días (2026-10-16 al 2026-10-16)...
+2026-10-16 21:00:00,241 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-10-16 21:00:02,392 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-10-16 21:00:08,406 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-10-16 21:00:08,406 | INFO | Sesión iniciada correctamente.
+2026-10-16 21:00:08,407 | INFO | Descargando datos crudos: Día 2026-10-16
+2026-10-16 21:00:29,650 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-10-16.png
+2026-10-16 21:00:29,650 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-10-16 21:00:31,526 | INFO | Día 2026-10-16 guardado en RAW BD (25,900 filas).
+2026-10-16 21:00:31,526 | INFO | Recolector finalizado. 25900 filas procesadas en 31.53s.
+2026-10-16 21:00:31,600 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-10-16 21:00:31,600 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-10-16
+2026-10-16 21:00:31,602 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-10-16 hasta 2026-10-16
+2026-10-16 21:00:31,602 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-10-16 21:00:31,914 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/10_2026...
+2026-10-16 21:00:32,122 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-10-16 21:00:32,732 | INFO | Authentication (password) successful!
+2026-10-16 21:00:33,452 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-10-16 21:00:36,388 | INFO | [chan 0] sftp session closed.
+2026-10-16 21:00:36,388 | INFO | ✅ ¡Inyección FTP exitosa para hites (17733 registros)!
+2026-10-16 21:00:36,390 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-10-17 21:00:00 -03)" executed successfully
+2026-10-17 21:00:00,001 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-10-19 21:00:00 -03)" (scheduled at 2026-10-17 21:00:00-03:00)
+2026-10-17 21:00:00,003 | INFO | Iniciando RECOLECTOR para 1 días (2026-10-17 al 2026-10-17)...
+2026-10-17 21:00:00,259 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-10-17 21:00:02,398 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-10-17 21:00:07,722 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-10-17 21:00:07,722 | INFO | Sesión iniciada correctamente.
+2026-10-17 21:00:07,722 | INFO | Descargando datos crudos: Día 2026-10-17
+2026-10-17 21:00:27,089 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-10-17.png
+2026-10-17 21:00:27,089 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-10-17 21:00:27,660 | INFO | Día 2026-10-17 guardado en RAW BD (11,440 filas).
+2026-10-17 21:00:27,660 | INFO | Recolector finalizado. 11440 filas procesadas en 27.66s.
+2026-10-17 21:00:27,730 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-10-17 21:00:27,731 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-10-17
+2026-10-17 21:00:27,733 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-10-17 hasta 2026-10-17
+2026-10-17 21:00:27,733 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-10-17 21:00:27,928 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/10_2026...
+2026-10-17 21:00:28,185 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-10-17 21:00:28,786 | INFO | Authentication (password) successful!
+2026-10-17 21:00:29,497 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-10-17 21:00:32,046 | INFO | [chan 0] sftp session closed.
+2026-10-17 21:00:32,047 | INFO | ✅ ¡Inyección FTP exitosa para hites (4921 registros)!
+2026-10-17 21:00:32,048 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-10-19 21:00:00 -03)" executed successfully
+2026-10-19 21:00:00,001 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-10-20 21:00:00 -03)" (scheduled at 2026-10-19 21:00:00-03:00)
+2026-10-19 21:00:00,010 | INFO | Iniciando RECOLECTOR para 1 días (2026-10-19 al 2026-10-19)...
+2026-10-19 21:00:00,385 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-10-19 21:00:02,522 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-10-19 21:00:08,562 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-10-19 21:00:08,563 | INFO | Sesión iniciada correctamente.
+2026-10-19 21:00:08,563 | INFO | Descargando datos crudos: Día 2026-10-19
+2026-10-19 21:00:29,768 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-10-19.png
+2026-10-19 21:00:29,768 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-10-19 21:00:30,717 | INFO | Día 2026-10-19 guardado en RAW BD (30,680 filas).
+2026-10-19 21:00:30,717 | INFO | Recolector finalizado. 30680 filas procesadas en 30.71s.
+2026-10-19 21:00:30,789 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-10-19 21:00:30,789 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-10-19
+2026-10-19 21:00:30,791 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-10-19 hasta 2026-10-19
+2026-10-19 21:00:30,791 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-10-19 21:00:31,156 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/10_2026...
+2026-10-19 21:00:31,366 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-10-19 21:00:31,971 | INFO | Authentication (password) successful!
+2026-10-19 21:00:32,695 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-10-19 21:00:35,793 | INFO | [chan 0] sftp session closed.
+2026-10-19 21:00:35,794 | INFO | ✅ ¡Inyección FTP exitosa para hites (22437 registros)!
+2026-10-19 21:00:35,804 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-10-20 21:00:00 -03)" executed successfully
+2026-10-20 21:00:00,000 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-10-21 21:00:00 -03)" (scheduled at 2026-10-20 21:00:00-03:00)
+2026-10-20 21:00:00,002 | INFO | Iniciando RECOLECTOR para 1 días (2026-10-20 al 2026-10-20)...
+2026-10-20 21:00:00,213 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-10-20 21:00:02,342 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-10-20 21:00:08,182 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-10-20 21:00:08,182 | INFO | Sesión iniciada correctamente.
+2026-10-20 21:00:08,183 | INFO | Descargando datos crudos: Día 2026-10-20
+2026-10-20 21:00:27,207 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-10-20.png
+2026-10-20 21:00:27,207 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-10-20 21:00:28,553 | INFO | Día 2026-10-20 guardado en RAW BD (28,374 filas).
+2026-10-20 21:00:28,553 | INFO | Recolector finalizado. 28374 filas procesadas en 28.55s.
+2026-10-20 21:00:28,619 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-10-20 21:00:28,619 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-10-20
+2026-10-20 21:00:28,621 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-10-20 hasta 2026-10-20
+2026-10-20 21:00:28,621 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-10-20 21:00:29,064 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/10_2026...
+2026-10-20 21:00:29,322 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-10-20 21:00:29,931 | INFO | Authentication (password) successful!
+2026-10-20 21:00:30,711 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-10-20 21:00:33,694 | INFO | [chan 0] sftp session closed.
+2026-10-20 21:00:33,694 | INFO | ✅ ¡Inyección FTP exitosa para hites (18080 registros)!
+2026-10-20 21:00:33,699 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-10-21 21:00:00 -03)" executed successfully
+2026-10-21 21:00:00,000 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-10-22 21:00:00 -03)" (scheduled at 2026-10-21 21:00:00-03:00)
+2026-10-21 21:00:00,001 | INFO | Iniciando RECOLECTOR para 1 días (2026-10-21 al 2026-10-21)...
+2026-10-21 21:00:00,212 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-10-21 21:00:02,356 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-10-21 21:00:06,790 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-10-21 21:00:06,790 | INFO | Sesión iniciada correctamente.
+2026-10-21 21:00:06,790 | INFO | Descargando datos crudos: Día 2026-10-21
+2026-10-21 21:00:26,601 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-10-21.png
+2026-10-21 21:00:26,601 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-10-21 21:00:27,701 | INFO | Día 2026-10-21 guardado en RAW BD (34,565 filas).
+2026-10-21 21:00:27,701 | INFO | Recolector finalizado. 34565 filas procesadas en 27.7s.
+2026-10-21 21:00:27,777 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-10-21 21:00:27,777 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-10-21
+2026-10-21 21:00:27,778 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-10-21 hasta 2026-10-21
+2026-10-21 21:00:27,778 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-10-21 21:00:28,123 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/10_2026...
+2026-10-21 21:00:28,374 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-10-21 21:00:28,958 | INFO | Authentication (password) successful!
+2026-10-21 21:00:29,704 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-10-21 21:00:32,567 | INFO | [chan 0] sftp session closed.
+2026-10-21 21:00:32,567 | INFO | ✅ ¡Inyección FTP exitosa para hites (20365 registros)!
+2026-10-21 21:00:32,571 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-10-22 21:00:00 -03)" executed successfully
+2026-10-22 21:00:00,000 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-10-23 21:00:00 -03)" (scheduled at 2026-10-22 21:00:00-03:00)
+2026-10-22 21:00:00,001 | INFO | Iniciando RECOLECTOR para 1 días (2026-10-22 al 2026-10-22)...
+2026-10-22 21:00:00,221 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-10-22 21:00:02,345 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-10-22 21:00:08,423 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-10-22 21:00:08,423 | INFO | Sesión iniciada correctamente.
+2026-10-22 21:00:08,423 | INFO | Descargando datos crudos: Día 2026-10-22
+2026-10-22 21:00:29,748 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-10-22.png
+2026-10-22 21:00:29,748 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-10-22 21:00:30,718 | INFO | Día 2026-10-22 guardado en RAW BD (31,819 filas).
+2026-10-22 21:00:30,718 | INFO | Recolector finalizado. 31819 filas procesadas en 30.72s.
+2026-10-22 21:00:30,792 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-10-22 21:00:30,792 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-10-22
+2026-10-22 21:00:30,793 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-10-22 hasta 2026-10-22
+2026-10-22 21:00:30,793 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-10-22 21:00:31,058 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/10_2026...
+2026-10-22 21:00:31,312 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-10-22 21:00:31,896 | INFO | Authentication (password) successful!
+2026-10-22 21:00:32,671 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-10-22 21:00:35,435 | INFO | [chan 0] sftp session closed.
+2026-10-22 21:00:35,435 | INFO | ✅ ¡Inyección FTP exitosa para hites (14623 registros)!
+2026-10-22 21:00:35,439 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-10-23 21:00:00 -03)" executed successfully
+2026-10-23 21:00:00,001 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-10-24 21:00:00 -03)" (scheduled at 2026-10-23 21:00:00-03:00)
+2026-10-23 21:00:00,009 | INFO | Iniciando RECOLECTOR para 1 días (2026-10-23 al 2026-10-23)...
+2026-10-23 21:00:00,448 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-10-23 21:00:02,581 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-10-23 21:00:06,991 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-10-23 21:00:06,991 | INFO | Sesión iniciada correctamente.
+2026-10-23 21:00:06,991 | INFO | Descargando datos crudos: Día 2026-10-23
+2026-10-23 21:00:26,608 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-10-23.png
+2026-10-23 21:00:26,608 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-10-23 21:00:27,924 | INFO | Día 2026-10-23 guardado en RAW BD (23,669 filas).
+2026-10-23 21:00:27,925 | INFO | Recolector finalizado. 23669 filas procesadas en 27.92s.
+2026-10-23 21:00:27,988 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-10-23 21:00:27,988 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-10-23
+2026-10-23 21:00:27,989 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-10-23 hasta 2026-10-23
+2026-10-23 21:00:27,989 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-10-23 21:00:28,467 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/10_2026...
+2026-10-23 21:00:28,676 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-10-23 21:00:29,283 | INFO | Authentication (password) successful!
+2026-10-23 21:00:30,106 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-10-23 21:00:32,948 | INFO | [chan 0] sftp session closed.
+2026-10-23 21:00:32,949 | INFO | ✅ ¡Inyección FTP exitosa para hites (13913 registros)!
+2026-10-23 21:00:32,958 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-10-24 21:00:00 -03)" executed successfully
+2026-10-26 13:38:10,826 | INFO | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-10-26 13:38:10,827 | INFO | Added job "orquestador_maestro" to job store "default"
+2026-10-26 13:38:10,827 | INFO | Scheduler started
+2026-10-26 13:38:10,830 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.19.0.2:5000
+2026-10-26 13:38:10,830 | INFO | [33mPress CTRL+C to quit[0m
+2026-10-26 13:52:53,056 | INFO | 172.19.0.3 - - [26/Oct/2026 13:52:53] "POST /api/login HTTP/1.1" 200 -
+2026-10-26 13:52:53,191 | INFO | 172.19.0.3 - - [26/Oct/2026 13:52:53] "GET /api/layout/hites HTTP/1.1" 200 -
+2026-10-26 13:52:53,209 | INFO | 172.19.0.3 - - [26/Oct/2026 13:52:53] "GET /api/server-time HTTP/1.1" 200 -
+2026-10-26 13:52:53,349 | INFO | 172.19.0.3 - - [26/Oct/2026 13:52:53] "GET /api/config/vicidial HTTP/1.1" 200 -
+2026-10-26 14:09:29,142 | INFO | Iniciando RECOLECTOR para 1 días (2026-10-24 al 2026-10-24)...
+2026-10-26 14:09:30,091 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-10-26 14:09:32,241 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-10-26 14:09:36,721 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-10-26 14:09:36,721 | INFO | Sesión iniciada correctamente.
+2026-10-26 14:09:36,721 | INFO | Descargando datos crudos: Día 2026-10-24
+2026-10-26 14:10:00,397 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-10-24.png
+2026-10-26 14:10:00,397 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-10-26 14:10:04,140 | INFO | Día 2026-10-24 guardado en RAW BD (63,594 filas).
+2026-10-26 14:10:04,141 | INFO | Recolector finalizado. 63594 filas procesadas en 35.02s.
+2026-10-26 14:10:04,225 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-10-26 14:10:04,226 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-10-24
+2026-10-26 14:10:04,229 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-10-24 hasta 2026-10-24
+2026-10-26 14:10:04,229 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-10-26 14:10:05,014 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/10_2026...
+2026-10-26 14:10:05,515 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-10-26 14:10:06,102 | INFO | Authentication (password) successful!
+2026-10-26 14:10:06,872 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-10-26 14:10:09,365 | INFO | [chan 0] sftp session closed.
+2026-10-26 14:10:09,365 | INFO | ✅ ¡Inyección FTP exitosa para hites (6013 registros)!
+2026-10-26 14:10:09,367 | INFO | 172.19.0.3 - - [26/Oct/2026 14:10:09] "POST /api/robot/rescate HTTP/1.1" 200 -
+2026-10-26 14:11:17,739 | INFO | Removed job etl_maestro_hites
+2026-10-26 14:11:17,743 | INFO | Added job "orquestador_maestro" to job store "default"
+2026-10-26 14:11:17,744 | INFO | 172.19.0.3 - - [26/Oct/2026 14:11:17] "POST /api/layout/hites/guardar HTTP/1.1" 200 -
+2026-10-27 08:02:13,297 | INFO | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-10-27 08:02:13,298 | INFO | Added job "orquestador_maestro" to job store "default"
+2026-10-27 08:02:13,298 | INFO | Scheduler started
+2026-10-27 08:02:13,300 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.19.0.3:5000
+2026-10-27 08:02:13,300 | INFO | [33mPress CTRL+C to quit[0m
+2026-10-27 08:45:40,662 | INFO | 172.19.0.2 - - [27/Oct/2026 08:45:40] "POST /api/login HTTP/1.1" 200 -
+2026-10-27 08:45:40,776 | INFO | 172.19.0.2 - - [27/Oct/2026 08:45:40] "GET /api/server-time HTTP/1.1" 200 -
+2026-10-27 08:45:40,799 | INFO | 172.19.0.2 - - [27/Oct/2026 08:45:40] "GET /api/layout/hites HTTP/1.1" 200 -
+2026-10-27 08:45:41,058 | INFO | 172.19.0.2 - - [27/Oct/2026 08:45:41] "GET /api/config/vicidial HTTP/1.1" 200 -
+2026-10-27 08:45:53,458 | INFO | Iniciando RECOLECTOR para 1 días (2026-10-26 al 2026-10-26)...
+2026-10-27 08:45:54,383 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-10-27 08:45:56,524 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-10-27 08:46:01,879 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-10-27 08:46:01,879 | INFO | Sesión iniciada correctamente.
+2026-10-27 08:46:01,879 | INFO | Descargando datos crudos: Día 2026-10-26
+2026-10-27 08:46:21,094 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-10-26.png
+2026-10-27 08:46:21,094 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-10-27 08:46:23,522 | INFO | Día 2026-10-26 guardado en RAW BD (23,031 filas).
+2026-10-27 08:46:23,522 | INFO | Recolector finalizado. 23031 filas procesadas en 30.09s.
+2026-10-27 08:46:23,595 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-10-27 08:46:23,595 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-10-26
+2026-10-27 08:46:23,601 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-10-26 hasta 2026-10-26
+2026-10-27 08:46:23,601 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-10-27 08:46:23,920 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/10_2026...
+2026-10-27 08:46:24,173 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-10-27 08:46:24,770 | INFO | Authentication (password) successful!
+2026-10-27 08:46:25,707 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-10-27 08:46:28,511 | INFO | [chan 0] sftp session closed.
+2026-10-27 08:46:28,511 | INFO | ✅ ¡Inyección FTP exitosa para hites (12262 registros)!
+2026-10-27 08:46:28,516 | INFO | 172.19.0.2 - - [27/Oct/2026 08:46:28] "POST /api/robot/rescate HTTP/1.1" 200 -
+2026-10-27 21:00:00,000 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-10-27 21:00:00 -03)" (scheduled at 2026-10-27 21:00:00-03:00)
+2026-10-27 21:00:00,002 | INFO | Iniciando RECOLECTOR para 1 días (2026-10-27 al 2026-10-27)...
+2026-10-27 21:00:00,219 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-10-27 21:00:02,346 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-10-27 21:00:06,795 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-10-27 21:00:06,795 | INFO | Sesión iniciada correctamente.
+2026-10-27 21:00:06,795 | INFO | Descargando datos crudos: Día 2026-10-27
+2026-10-27 21:00:26,552 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-10-27.png
+2026-10-27 21:00:26,552 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-10-27 21:00:28,748 | INFO | Día 2026-10-27 guardado en RAW BD (17,441 filas).
+2026-10-27 21:00:28,748 | INFO | Recolector finalizado. 17441 filas procesadas en 28.75s.
+2026-10-27 21:00:28,824 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-10-27 21:00:28,824 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-10-27
+2026-10-27 21:00:28,827 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-10-27 hasta 2026-10-27
+2026-10-27 21:00:28,828 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-10-27 21:00:29,014 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/10_2026...
+2026-10-27 21:00:29,216 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-10-27 21:00:29,813 | INFO | Authentication (password) successful!
+2026-10-27 21:00:30,662 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-10-27 21:00:32,838 | INFO | [chan 0] sftp session closed.
+2026-10-27 21:00:32,838 | INFO | ✅ ¡Inyección FTP exitosa para hites (905 registros)!
+2026-10-27 21:00:32,839 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-10-28 21:00:00 -03)" executed successfully
+2026-10-28 21:00:00,020 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-10-29 21:00:00 -03)" (scheduled at 2026-10-28 21:00:00-03:00)
+2026-10-28 21:00:00,077 | INFO | Iniciando RECOLECTOR para 1 días (2026-10-28 al 2026-10-28)...
+2026-10-28 21:00:01,016 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-10-28 21:00:03,156 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-10-28 21:00:07,603 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-10-28 21:00:07,603 | INFO | Sesión iniciada correctamente.
+2026-10-28 21:00:07,603 | INFO | Descargando datos crudos: Día 2026-10-28
+2026-10-28 21:00:26,756 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-10-28.png
+2026-10-28 21:00:26,756 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-10-28 21:00:28,574 | INFO | Día 2026-10-28 guardado en RAW BD (24,094 filas).
+2026-10-28 21:00:28,574 | INFO | Recolector finalizado. 24094 filas procesadas en 28.55s.
+2026-10-28 21:00:28,648 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-10-28 21:00:28,648 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-10-28
+2026-10-28 21:00:28,652 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-10-28 hasta 2026-10-28
+2026-10-28 21:00:28,652 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-10-28 21:00:28,917 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/10_2026...
+2026-10-28 21:00:29,126 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-10-28 21:00:29,748 | INFO | Authentication (password) successful!
+2026-10-28 21:00:30,588 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-10-28 21:00:32,798 | INFO | [chan 0] sftp session closed.
+2026-10-28 21:00:32,799 | INFO | ✅ ¡Inyección FTP exitosa para hites (817 registros)!
+2026-10-28 21:00:32,799 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-10-29 21:00:00 -03)" executed successfully
+2026-10-29 21:00:00,091 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-10-30 21:00:00 -03)" (scheduled at 2026-10-29 21:00:00-03:00)
+2026-10-29 21:00:00,276 | INFO | Iniciando RECOLECTOR para 1 días (2026-10-29 al 2026-10-29)...
+2026-10-29 21:00:01,783 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-10-29 21:00:03,987 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-10-29 21:00:09,948 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-10-29 21:00:09,949 | INFO | Sesión iniciada correctamente.
+2026-10-29 21:00:09,949 | INFO | Descargando datos crudos: Día 2026-10-29
+2026-10-29 21:00:29,570 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-10-29.png
+2026-10-29 21:00:29,570 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-10-29 21:00:31,965 | INFO | Día 2026-10-29 guardado en RAW BD (21,012 filas).
+2026-10-29 21:00:31,965 | INFO | Recolector finalizado. 21012 filas procesadas en 31.85s.
+2026-10-29 21:00:32,030 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-10-29 21:00:32,030 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-10-29
+2026-10-29 21:00:32,036 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-10-29 hasta 2026-10-29
+2026-10-29 21:00:32,036 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-10-29 21:00:33,327 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/10_2026...
+2026-10-29 21:00:33,536 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-10-29 21:00:34,163 | INFO | Authentication (password) successful!
+2026-10-29 21:00:35,021 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-10-29 21:00:37,787 | INFO | [chan 0] sftp session closed.
+2026-10-29 21:00:37,787 | INFO | ✅ ¡Inyección FTP exitosa para hites (7871 registros)!
+2026-10-29 21:00:37,790 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-10-30 21:00:00 -03)" executed successfully
+2026-10-30 21:00:00,001 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-10-31 21:00:00 -03)" (scheduled at 2026-10-30 21:00:00-03:00)
+2026-10-30 21:00:00,004 | INFO | Iniciando RECOLECTOR para 1 días (2026-10-30 al 2026-10-30)...
+2026-10-30 21:00:00,236 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-10-30 21:00:02,361 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-10-30 21:00:08,936 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-10-30 21:00:08,936 | INFO | Sesión iniciada correctamente.
+2026-10-30 21:00:08,936 | INFO | Descargando datos crudos: Día 2026-10-30
+2026-10-30 21:00:28,575 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-10-30.png
+2026-10-30 21:00:28,576 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-10-30 21:00:29,772 | INFO | Día 2026-10-30 guardado en RAW BD (38,851 filas).
+2026-10-30 21:00:29,772 | INFO | Recolector finalizado. 38851 filas procesadas en 29.77s.
+2026-10-30 21:00:29,846 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-10-30 21:00:29,846 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-10-30
+2026-10-30 21:00:29,848 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-10-30 hasta 2026-10-30
+2026-10-30 21:00:29,848 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-10-30 21:00:30,133 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/10_2026...
+2026-10-30 21:00:30,342 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-10-30 21:00:30,938 | INFO | Authentication (password) successful!
+2026-10-30 21:00:31,836 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-10-30 21:00:34,643 | INFO | [chan 0] sftp session closed.
+2026-10-30 21:00:34,643 | INFO | ✅ ¡Inyección FTP exitosa para hites (12102 registros)!
+2026-10-30 21:00:34,644 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-10-31 21:00:00 -03)" executed successfully
+2026-10-31 21:00:00,001 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-02 21:00:00 -03)" (scheduled at 2026-10-31 21:00:00-03:00)
+2026-10-31 21:00:00,003 | INFO | Iniciando RECOLECTOR para 1 días (2026-10-31 al 2026-10-31)...
+2026-10-31 21:00:00,245 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-10-31 21:00:02,386 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-10-31 21:00:06,821 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-10-31 21:00:06,821 | INFO | Sesión iniciada correctamente.
+2026-10-31 21:00:06,821 | INFO | Descargando datos crudos: Día 2026-10-31
+2026-10-31 21:00:27,067 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-10-31.png
+2026-10-31 21:00:27,067 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-10-31 21:00:27,070 | INFO | Recolector finalizado. 0 filas procesadas en 27.07s.
+2026-10-31 21:00:27,127 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-10-31 21:00:27,127 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-10-31
+2026-10-31 21:00:27,128 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-10-31 hasta 2026-10-31
+2026-10-31 21:00:27,128 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-10-31 21:00:27,301 | INFO | ⚠️ El Motor SQL no arrojó resultados para hites. No se enviará FTP.
+2026-10-31 21:00:27,301 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-02 21:00:00 -03)" executed successfully
+2026-11-02 11:37:48,152 | INFO | 172.26.10.5 - - [02/Nov/2026 11:37:48] "[33mGET / HTTP/1.0[0m" 404 -
+2026-11-02 11:37:53,963 | INFO | 172.26.10.5 - - [02/Nov/2026 11:37:53] "[33mGET / HTTP/1.0[0m" 404 -
+2026-11-02 11:37:53,963 | INFO | 172.26.10.5 - - [02/Nov/2026 11:37:53] "[33mGET /nmaplowercheck1793630494 HTTP/1.1[0m" 404 -
+2026-11-02 11:37:53,965 | INFO | 172.26.10.5 - - [02/Nov/2026 11:37:53] "[33mPOST /sdk HTTP/1.1[0m" 404 -
+2026-11-02 11:37:54,228 | INFO | 172.26.10.5 - - [02/Nov/2026 11:37:54] "[33mGET /HNAP1 HTTP/1.1[0m" 404 -
+2026-11-02 11:37:54,414 | INFO | 172.26.10.5 - - [02/Nov/2026 11:37:54] "[33mGET /evox/about HTTP/1.1[0m" 404 -
+2026-11-02 11:38:24,580 | ERROR | 172.26.10.5 - - [02/Nov/2026 11:38:24] code 400, message Bad request syntax ('\x002Ð\x01\x00\x01\x00,\x10A\x00\x04\x11^\x00\x04\x11m\x00\x04\x11Z\x00\x18\x14\x04\x14\x03\x00\x07$\x07\x00\x08$\x0f\x00\x08\x14@\x00\x08\x14t\x00\x08\x00\x04\x11G')
+2026-11-02 11:38:24,581 | INFO | 172.26.10.5 - - [02/Nov/2026 11:38:24] "[31m[1m\x002Ð\x01\x00\x01\x00,\x10A\x00\x04\x11^\x00\x04\x11m\x00\x04\x11Z\x00\x18\x14\x04\x14\x03\x00\x07$\x07\x00\x08$\x0f\x00\x08\x14@\x00\x08\x14t\x00\x08\x00\x04\x11G[0m" 400 -
+2026-11-02 11:38:24,702 | INFO | 172.26.10.5 - - [02/Nov/2026 11:38:24] "[33mGET / HTTP/1.0[0m" 404 -
+2026-11-02 11:38:24,974 | INFO | 172.26.10.5 - - [02/Nov/2026 11:38:24] "[33mGET / HTTP/1.1[0m" 404 -
+2026-11-02 21:00:00,000 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-03 21:00:00 -03)" (scheduled at 2026-11-02 21:00:00-03:00)
+2026-11-02 21:00:00,022 | INFO | Iniciando RECOLECTOR para 1 días (2026-11-02 al 2026-11-02)...
+2026-11-02 21:00:00,380 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-11-02 21:00:02,509 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-11-02 21:00:09,277 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-11-02 21:00:09,277 | INFO | Sesión iniciada correctamente.
+2026-11-02 21:00:09,277 | INFO | Descargando datos crudos: Día 2026-11-02
+2026-11-02 21:00:28,653 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-11-02.png
+2026-11-02 21:00:28,653 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-11-02 21:00:29,858 | INFO | Día 2026-11-02 guardado en RAW BD (20,676 filas).
+2026-11-02 21:00:29,858 | INFO | Recolector finalizado. 20676 filas procesadas en 29.86s.
+2026-11-02 21:00:29,931 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-11-02 21:00:29,931 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-11-02
+2026-11-02 21:00:29,933 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-11-02 hasta 2026-11-02
+2026-11-02 21:00:29,933 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-11-02 21:00:30,262 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/11_2026...
+2026-11-02 21:00:30,587 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-11-02 21:00:31,178 | INFO | Authentication (password) successful!
+2026-11-02 21:00:31,734 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-11-02 21:00:34,878 | INFO | [chan 0] sftp session closed.
+2026-11-02 21:00:34,878 | INFO | ✅ ¡Inyección FTP exitosa para hites (15004 registros)!
+2026-11-02 21:00:34,882 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-03 21:00:00 -03)" executed successfully
+2026-11-03 12:34:01,632 | INFO | 172.19.0.2 - - [03/Nov/2026 12:34:01] "[33mGET /api HTTP/1.1[0m" 404 -
+2026-11-03 12:40:28,687 | INFO | 172.19.0.2 - - [03/Nov/2026 12:40:28] "[33mGET /api HTTP/1.1[0m" 404 -
+2026-11-03 12:50:58,858 | INFO | 172.19.0.2 - - [03/Nov/2026 12:50:58] "[33mGET /api HTTP/1.1[0m" 404 -
+2026-11-03 21:00:00,000 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-04 21:00:00 -03)" (scheduled at 2026-11-03 21:00:00-03:00)
+2026-11-03 21:00:00,001 | INFO | Iniciando RECOLECTOR para 1 días (2026-11-03 al 2026-11-03)...
+2026-11-03 21:00:00,228 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-11-03 21:00:02,369 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-11-03 21:00:09,101 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-11-03 21:00:09,102 | INFO | Sesión iniciada correctamente.
+2026-11-03 21:00:09,102 | INFO | Descargando datos crudos: Día 2026-11-03
+2026-11-03 21:00:30,998 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-11-03.png
+2026-11-03 21:00:30,998 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-11-03 21:00:32,130 | INFO | Día 2026-11-03 guardado en RAW BD (32,928 filas).
+2026-11-03 21:00:32,130 | INFO | Recolector finalizado. 32928 filas procesadas en 32.13s.
+2026-11-03 21:00:32,201 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-11-03 21:00:32,201 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-11-03
+2026-11-03 21:00:32,203 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-11-03 hasta 2026-11-03
+2026-11-03 21:00:32,203 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-11-03 21:00:32,680 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/11_2026...
+2026-11-03 21:00:32,886 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-11-03 21:00:33,484 | INFO | Authentication (password) successful!
+2026-11-03 21:00:34,000 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-11-03 21:00:37,019 | INFO | [chan 0] sftp session closed.
+2026-11-03 21:00:37,019 | INFO | ✅ ¡Inyección FTP exitosa para hites (19876 registros)!
+2026-11-03 21:00:37,024 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-04 21:00:00 -03)" executed successfully
+2026-11-04 21:00:00,001 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-05 21:00:00 -03)" (scheduled at 2026-11-04 21:00:00-03:00)
+2026-11-04 21:00:00,005 | INFO | Iniciando RECOLECTOR para 1 días (2026-11-04 al 2026-11-04)...
+2026-11-04 21:00:00,349 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-11-04 21:00:02,488 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-11-04 21:00:06,925 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-11-04 21:00:06,925 | INFO | Sesión iniciada correctamente.
+2026-11-04 21:00:06,925 | INFO | Descargando datos crudos: Día 2026-11-04
+2026-11-04 21:00:26,924 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-11-04.png
+2026-11-04 21:00:26,925 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-11-04 21:00:28,083 | INFO | Día 2026-11-04 guardado en RAW BD (41,077 filas).
+2026-11-04 21:00:28,083 | INFO | Recolector finalizado. 41077 filas procesadas en 28.08s.
+2026-11-04 21:00:28,160 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-11-04 21:00:28,160 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-11-04
+2026-11-04 21:00:28,163 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-11-04 hasta 2026-11-04
+2026-11-04 21:00:28,163 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-11-04 21:00:28,513 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/11_2026...
+2026-11-04 21:00:28,764 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-11-04 21:00:29,347 | INFO | Authentication (password) successful!
+2026-11-04 21:00:29,880 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-11-04 21:00:32,680 | INFO | [chan 0] sftp session closed.
+2026-11-04 21:00:32,680 | INFO | ✅ ¡Inyección FTP exitosa para hites (14928 registros)!
+2026-11-04 21:00:32,684 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-05 21:00:00 -03)" executed successfully
+2026-11-05 09:34:46,495 | INFO | Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-11-05 09:34:46,496 | INFO | Added job "orquestador_maestro" to job store "default"
+2026-11-05 09:34:46,496 | INFO | Scheduler started
+2026-11-05 09:34:46,498 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.19.0.3:5000
+2026-11-05 09:34:46,498 | INFO | [33mPress CTRL+C to quit[0m
+2026-11-05 21:00:00,059 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-06 21:00:00 -03)" (scheduled at 2026-11-05 21:00:00-03:00)
+2026-11-05 21:00:00,359 | INFO | Iniciando RECOLECTOR para 1 días (2026-11-05 al 2026-11-05)...
+2026-11-05 21:00:01,860 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-11-05 21:00:04,018 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-11-05 21:00:08,445 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-11-05 21:00:08,445 | INFO | Sesión iniciada correctamente.
+2026-11-05 21:00:08,445 | INFO | Descargando datos crudos: Día 2026-11-05
+2026-11-05 21:00:29,996 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-11-05.png
+2026-11-05 21:00:29,997 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-11-05 21:00:34,296 | INFO | Día 2026-11-05 guardado en RAW BD (47,033 filas).
+2026-11-05 21:00:34,296 | INFO | Recolector finalizado. 47033 filas procesadas en 34.22s.
+2026-11-05 21:00:34,360 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-11-05 21:00:34,360 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-11-05
+2026-11-05 21:00:34,364 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-11-05 hasta 2026-11-05
+2026-11-05 21:00:34,364 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-11-05 21:00:34,729 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/11_2026...
+2026-11-05 21:00:34,984 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-11-05 21:00:35,618 | INFO | Authentication (password) successful!
+2026-11-05 21:00:36,163 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-11-05 21:00:39,069 | INFO | [chan 0] sftp session closed.
+2026-11-05 21:00:39,069 | INFO | ✅ ¡Inyección FTP exitosa para hites (17669 registros)!
+2026-11-05 21:00:39,071 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-06 21:00:00 -03)" executed successfully
+2026-11-06 21:00:00,001 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-07 21:00:00 -03)" (scheduled at 2026-11-06 21:00:00-03:00)
+2026-11-06 21:00:00,003 | INFO | Iniciando RECOLECTOR para 1 días (2026-11-06 al 2026-11-06)...
+2026-11-06 21:00:00,238 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-11-06 21:00:02,375 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-11-06 21:00:06,812 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-11-06 21:00:06,812 | INFO | Sesión iniciada correctamente.
+2026-11-06 21:00:06,812 | INFO | Descargando datos crudos: Día 2026-11-06
+2026-11-06 21:00:26,265 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-11-06.png
+2026-11-06 21:00:26,265 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-11-06 21:00:28,174 | INFO | Día 2026-11-06 guardado en RAW BD (25,169 filas).
+2026-11-06 21:00:28,174 | INFO | Recolector finalizado. 25169 filas procesadas en 28.17s.
+2026-11-06 21:00:28,248 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-11-06 21:00:28,248 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-11-06
+2026-11-06 21:00:28,251 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-11-06 hasta 2026-11-06
+2026-11-06 21:00:28,251 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-11-06 21:00:28,537 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/11_2026...
+2026-11-06 21:00:28,793 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-11-06 21:00:29,399 | INFO | Authentication (password) successful!
+2026-11-06 21:00:29,953 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-11-06 21:00:32,696 | INFO | [chan 0] sftp session closed.
+2026-11-06 21:00:32,696 | INFO | ✅ ¡Inyección FTP exitosa para hites (9641 registros)!
+2026-11-06 21:00:32,699 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-07 21:00:00 -03)" executed successfully
+2026-11-07 21:00:00,001 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-09 21:00:00 -03)" (scheduled at 2026-11-07 21:00:00-03:00)
+2026-11-07 21:00:00,005 | INFO | Iniciando RECOLECTOR para 1 días (2026-11-07 al 2026-11-07)...
+2026-11-07 21:00:00,230 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-11-07 21:00:02,375 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-11-07 21:00:06,796 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-11-07 21:00:06,796 | INFO | Sesión iniciada correctamente.
+2026-11-07 21:00:06,796 | INFO | Descargando datos crudos: Día 2026-11-07
+2026-11-07 21:00:26,530 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-11-07.png
+2026-11-07 21:00:26,530 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-11-07 21:00:26,881 | INFO | Día 2026-11-07 guardado en RAW BD (1,828 filas).
+2026-11-07 21:00:26,881 | INFO | Recolector finalizado. 1828 filas procesadas en 26.88s.
+2026-11-07 21:00:26,950 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-11-07 21:00:26,950 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-11-07
+2026-11-07 21:00:26,953 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-11-07 hasta 2026-11-07
+2026-11-07 21:00:26,953 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-11-07 21:00:27,173 | INFO | ⚠️ El Motor SQL no arrojó resultados para hites. No se enviará FTP.
+2026-11-07 21:00:27,173 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-09 21:00:00 -03)" executed successfully
+2026-11-09 14:44:31,668 | INFO | 172.26.10.7 - - [09/Nov/2026 14:44:31] "[33mGET / HTTP/1.1[0m" 404 -
+2026-11-09 14:44:32,016 | INFO | 172.26.10.7 - - [09/Nov/2026 14:44:32] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-11-09 14:45:58,634 | INFO | 172.19.0.2 - - [09/Nov/2026 14:45:58] "POST /api/login HTTP/1.1" 200 -
+2026-11-09 14:45:58,739 | INFO | 172.19.0.2 - - [09/Nov/2026 14:45:58] "GET /api/server-time HTTP/1.1" 200 -
+2026-11-09 14:45:58,753 | INFO | 172.19.0.2 - - [09/Nov/2026 14:45:58] "GET /api/layout/hites HTTP/1.1" 200 -
+2026-11-09 14:45:58,950 | INFO | 172.19.0.2 - - [09/Nov/2026 14:45:58] "GET /api/config/vicidial HTTP/1.1" 200 -
+2026-11-09 14:50:36,120 | INFO | Removed job etl_maestro_hites
+2026-11-09 14:50:36,124 | INFO | Added job "orquestador_maestro" to job store "default"
+2026-11-09 14:50:36,125 | INFO | 172.19.0.2 - - [09/Nov/2026 14:50:36] "POST /api/layout/hites/guardar HTTP/1.1" 200 -
+2026-11-09 14:51:17,617 | INFO | Removed job etl_maestro_hites
+2026-11-09 14:51:17,619 | INFO | Added job "orquestador_maestro" to job store "default"
+2026-11-09 14:51:17,621 | INFO | 172.19.0.2 - - [09/Nov/2026 14:51:17] "POST /api/layout/hites/guardar HTTP/1.1" 200 -
+2026-11-09 14:51:29,843 | INFO | Removed job etl_maestro_hites
+2026-11-09 14:51:29,846 | INFO | Added job "orquestador_maestro" to job store "default"
+2026-11-09 14:51:29,848 | INFO | 172.19.0.2 - - [09/Nov/2026 14:51:29] "POST /api/layout/hites/guardar HTTP/1.1" 200 -
+2026-11-09 14:51:37,900 | INFO | Removed job etl_maestro_hites
+2026-11-09 14:51:37,903 | INFO | Added job "orquestador_maestro" to job store "default"
+2026-11-09 14:51:37,904 | INFO | 172.19.0.2 - - [09/Nov/2026 14:51:37] "POST /api/layout/hites/guardar HTTP/1.1" 200 -
+2026-11-09 21:00:00,000 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-10 21:00:00 -03)" (scheduled at 2026-11-09 21:00:00-03:00)
+2026-11-09 21:00:00,002 | INFO | Iniciando RECOLECTOR para 1 días (2026-11-09 al 2026-11-09)...
+2026-11-09 21:00:00,870 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-11-09 21:00:03,033 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-11-09 21:00:09,717 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-11-09 21:00:09,717 | INFO | Sesión iniciada correctamente.
+2026-11-09 21:00:09,717 | INFO | Descargando datos crudos: Día 2026-11-09
+2026-11-09 21:00:29,285 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-11-09.png
+2026-11-09 21:00:29,285 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-11-09 21:00:30,968 | INFO | Día 2026-11-09 guardado en RAW BD (22,321 filas).
+2026-11-09 21:00:30,968 | INFO | Recolector finalizado. 22321 filas procesadas en 30.97s.
+2026-11-09 21:00:31,028 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-11-09 21:00:31,028 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-11-09
+2026-11-09 21:00:31,029 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-11-09 hasta 2026-11-09
+2026-11-09 21:00:31,029 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-11-09 21:00:31,354 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/11_2026...
+2026-11-09 21:00:31,661 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-11-09 21:00:32,264 | INFO | Authentication (password) successful!
+2026-11-09 21:00:32,864 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-11-09 21:00:35,747 | INFO | [chan 0] sftp session closed.
+2026-11-09 21:00:35,748 | INFO | ✅ ¡Inyección FTP exitosa para hites (12840 registros)!
+2026-11-09 21:00:35,751 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-10 21:00:00 -03)" executed successfully
+2026-11-10 08:15:03,074 | INFO | 172.19.0.2 - - [10/Nov/2026 08:15:03] "POST /api/login HTTP/1.1" 200 -
+2026-11-10 08:15:03,178 | INFO | 172.19.0.2 - - [10/Nov/2026 08:15:03] "GET /api/server-time HTTP/1.1" 200 -
+2026-11-10 08:15:03,181 | INFO | 172.19.0.2 - - [10/Nov/2026 08:15:03] "GET /api/layout/hites HTTP/1.1" 200 -
+2026-11-10 08:15:03,441 | INFO | 172.19.0.2 - - [10/Nov/2026 08:15:03] "GET /api/config/vicidial HTTP/1.1" 200 -
+2026-11-10 08:17:29,284 | INFO | Removed job etl_maestro_hites
+2026-11-10 08:17:29,287 | INFO | Added job "orquestador_maestro" to job store "default"
+2026-11-10 08:17:29,288 | INFO | 172.19.0.2 - - [10/Nov/2026 08:17:29] "POST /api/layout/hites/guardar HTTP/1.1" 200 -
+2026-11-10 08:17:41,879 | INFO | Iniciando RECOLECTOR para 1 días (2026-11-09 al 2026-11-09)...
+2026-11-10 08:17:42,464 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-11-10 08:17:44,663 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-11-10 08:17:49,102 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-11-10 08:17:49,102 | INFO | Sesión iniciada correctamente.
+2026-11-10 08:17:49,102 | INFO | Descargando datos crudos: Día 2026-11-09
+2026-11-10 08:18:11,769 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-11-09.png
+2026-11-10 08:18:11,769 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-11-10 08:18:14,321 | INFO | Día 2026-11-09 guardado en RAW BD (22,321 filas).
+2026-11-10 08:18:14,321 | INFO | Recolector finalizado. 22321 filas procesadas en 32.44s.
+2026-11-10 08:18:14,395 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-11-10 08:18:14,395 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-11-09
+2026-11-10 08:18:14,399 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-11-09 hasta 2026-11-09
+2026-11-10 08:18:14,399 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-11-10 08:18:14,840 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/11_2026...
+2026-11-10 08:18:15,038 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-11-10 08:18:15,631 | INFO | Authentication (password) successful!
+2026-11-10 08:18:16,206 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-11-10 08:18:19,050 | INFO | [chan 0] sftp session closed.
+2026-11-10 08:18:19,050 | INFO | ✅ ¡Inyección FTP exitosa para hites (12840 registros)!
+2026-11-10 08:18:19,055 | INFO | 172.19.0.2 - - [10/Nov/2026 08:18:19] "POST /api/robot/rescate HTTP/1.1" 200 -
+2026-11-10 21:00:00,001 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-11 21:00:00 -03)" (scheduled at 2026-11-10 21:00:00-03:00)
+2026-11-10 21:00:00,004 | INFO | Iniciando RECOLECTOR para 1 días (2026-11-10 al 2026-11-10)...
+2026-11-10 21:00:00,230 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-11-10 21:00:02,390 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-11-10 21:00:06,820 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-11-10 21:00:06,820 | INFO | Sesión iniciada correctamente.
+2026-11-10 21:00:06,820 | INFO | Descargando datos crudos: Día 2026-11-10
+2026-11-10 21:00:29,697 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-11-10.png
+2026-11-10 21:00:29,697 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-11-10 21:00:30,593 | INFO | Día 2026-11-10 guardado en RAW BD (26,699 filas).
+2026-11-10 21:00:30,593 | INFO | Recolector finalizado. 26699 filas procesadas en 30.59s.
+2026-11-10 21:00:30,672 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-11-10 21:00:30,672 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-11-10
+2026-11-10 21:00:30,675 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-11-10 hasta 2026-11-10
+2026-11-10 21:00:30,675 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-11-10 21:00:30,990 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/11_2026...
+2026-11-10 21:00:31,409 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-11-10 21:00:31,996 | INFO | Authentication (password) successful!
+2026-11-10 21:00:32,573 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-11-10 21:00:35,301 | INFO | [chan 0] sftp session closed.
+2026-11-10 21:00:35,302 | INFO | ✅ ¡Inyección FTP exitosa para hites (12146 registros)!
+2026-11-10 21:00:35,304 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-11 21:00:00 -03)" executed successfully
+2026-11-11 21:00:00,001 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-12 21:00:00 -03)" (scheduled at 2026-11-11 21:00:00-03:00)
+2026-11-11 21:00:00,004 | INFO | Iniciando RECOLECTOR para 1 días (2026-11-11 al 2026-11-11)...
+2026-11-11 21:00:00,440 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-11-11 21:00:02,570 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-11-11 21:00:07,013 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-11-11 21:00:07,013 | INFO | Sesión iniciada correctamente.
+2026-11-11 21:00:07,013 | INFO | Descargando datos crudos: Día 2026-11-11
+2026-11-11 21:00:30,374 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-11-11.png
+2026-11-11 21:00:30,374 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-11-11 21:00:31,180 | INFO | Día 2026-11-11 guardado en RAW BD (22,520 filas).
+2026-11-11 21:00:31,180 | INFO | Recolector finalizado. 22520 filas procesadas en 31.18s.
+2026-11-11 21:00:31,252 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-11-11 21:00:31,252 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-11-11
+2026-11-11 21:00:31,254 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-11-11 hasta 2026-11-11
+2026-11-11 21:00:31,254 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-11-11 21:00:31,635 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/11_2026...
+2026-11-11 21:00:31,895 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-11-11 21:00:32,504 | INFO | Authentication (password) successful!
+2026-11-11 21:00:33,120 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-11-11 21:00:35,949 | INFO | [chan 0] sftp session closed.
+2026-11-11 21:00:35,949 | INFO | ✅ ¡Inyección FTP exitosa para hites (11111 registros)!
+2026-11-11 21:00:35,950 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-12 21:00:00 -03)" executed successfully
+2026-11-12 21:00:00,000 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-13 21:00:00 -03)" (scheduled at 2026-11-12 21:00:00-03:00)
+2026-11-12 21:00:00,001 | INFO | Iniciando RECOLECTOR para 1 días (2026-11-12 al 2026-11-12)...
+2026-11-12 21:00:00,288 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-11-12 21:00:02,414 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-11-12 21:00:06,845 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-11-12 21:00:06,845 | INFO | Sesión iniciada correctamente.
+2026-11-12 21:00:06,845 | INFO | Descargando datos crudos: Día 2026-11-12
+2026-11-12 21:00:26,851 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-11-12.png
+2026-11-12 21:00:26,851 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-11-12 21:00:27,636 | INFO | Día 2026-11-12 guardado en RAW BD (21,884 filas).
+2026-11-12 21:00:27,636 | INFO | Recolector finalizado. 21884 filas procesadas en 27.64s.
+2026-11-12 21:00:27,707 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-11-12 21:00:27,707 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-11-12
+2026-11-12 21:00:27,710 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-11-12 hasta 2026-11-12
+2026-11-12 21:00:27,710 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-11-12 21:00:27,986 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/11_2026...
+2026-11-12 21:00:28,235 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-11-12 21:00:28,819 | INFO | Authentication (password) successful!
+2026-11-12 21:00:29,414 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-11-12 21:00:32,080 | INFO | [chan 0] sftp session closed.
+2026-11-12 21:00:32,080 | INFO | ✅ ¡Inyección FTP exitosa para hites (8882 registros)!
+2026-11-12 21:00:32,083 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-13 21:00:00 -03)" executed successfully
+2026-11-13 21:00:00,000 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-14 21:00:00 -03)" (scheduled at 2026-11-13 21:00:00-03:00)
+2026-11-13 21:00:00,001 | INFO | Iniciando RECOLECTOR para 1 días (2026-11-13 al 2026-11-13)...
+2026-11-13 21:00:00,315 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-11-13 21:00:02,483 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-11-13 21:00:06,909 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-11-13 21:00:06,909 | INFO | Sesión iniciada correctamente.
+2026-11-13 21:00:06,909 | INFO | Descargando datos crudos: Día 2026-11-13
+2026-11-13 21:00:27,261 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-11-13.png
+2026-11-13 21:00:27,261 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-11-13 21:00:28,519 | INFO | Día 2026-11-13 guardado en RAW BD (28,440 filas).
+2026-11-13 21:00:28,519 | INFO | Recolector finalizado. 28440 filas procesadas en 28.52s.
+2026-11-13 21:00:28,594 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-11-13 21:00:28,595 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-11-13
+2026-11-13 21:00:28,598 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-11-13 hasta 2026-11-13
+2026-11-13 21:00:28,598 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-11-13 21:00:28,966 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/11_2026...
+2026-11-13 21:00:29,272 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-11-13 21:00:29,866 | INFO | Authentication (password) successful!
+2026-11-13 21:00:30,467 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-11-13 21:00:33,364 | INFO | [chan 0] sftp session closed.
+2026-11-13 21:00:33,364 | INFO | ✅ ¡Inyección FTP exitosa para hites (14222 registros)!
+2026-11-13 21:00:33,368 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-14 21:00:00 -03)" executed successfully
+2026-11-14 21:00:00,001 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-16 21:00:00 -03)" (scheduled at 2026-11-14 21:00:00-03:00)
+2026-11-14 21:00:00,003 | INFO | Iniciando RECOLECTOR para 1 días (2026-11-14 al 2026-11-14)...
+2026-11-14 21:00:00,710 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-11-14 21:00:02,887 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-11-14 21:00:07,317 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-11-14 21:00:07,317 | INFO | Sesión iniciada correctamente.
+2026-11-14 21:00:07,317 | INFO | Descargando datos crudos: Día 2026-11-14
+2026-11-14 21:00:28,105 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-11-14.png
+2026-11-14 21:00:28,105 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-11-14 21:00:29,475 | INFO | Día 2026-11-14 guardado en RAW BD (22,475 filas).
+2026-11-14 21:00:29,475 | INFO | Recolector finalizado. 22475 filas procesadas en 29.47s.
+2026-11-14 21:00:29,536 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-11-14 21:00:29,536 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-11-14
+2026-11-14 21:00:29,537 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-11-14 hasta 2026-11-14
+2026-11-14 21:00:29,537 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-11-14 21:00:29,860 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/11_2026...
+2026-11-14 21:00:30,174 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-11-14 21:00:30,754 | INFO | Authentication (password) successful!
+2026-11-14 21:00:31,358 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-11-14 21:00:33,821 | INFO | [chan 0] sftp session closed.
+2026-11-14 21:00:33,821 | INFO | ✅ ¡Inyección FTP exitosa para hites (4950 registros)!
+2026-11-14 21:00:33,822 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-16 21:00:00 -03)" executed successfully
+2026-11-16 21:00:00,001 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-17 21:00:00 -03)" (scheduled at 2026-11-16 21:00:00-03:00)
+2026-11-16 21:00:00,005 | INFO | Iniciando RECOLECTOR para 1 días (2026-11-16 al 2026-11-16)...
+2026-11-16 21:00:00,262 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-11-16 21:00:02,426 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-11-16 21:00:06,894 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-11-16 21:00:06,894 | INFO | Sesión iniciada correctamente.
+2026-11-16 21:00:06,894 | INFO | Descargando datos crudos: Día 2026-11-16
+2026-11-16 21:00:28,458 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-11-16.png
+2026-11-16 21:00:28,458 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-11-16 21:00:30,555 | INFO | Día 2026-11-16 guardado en RAW BD (27,746 filas).
+2026-11-16 21:00:30,555 | INFO | Recolector finalizado. 27746 filas procesadas en 30.55s.
+2026-11-16 21:00:30,627 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-11-16 21:00:30,627 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-11-16
+2026-11-16 21:00:30,630 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-11-16 hasta 2026-11-16
+2026-11-16 21:00:30,630 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-11-16 21:00:31,040 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/11_2026...
+2026-11-16 21:00:31,343 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-11-16 21:00:31,936 | INFO | Authentication (password) successful!
+2026-11-16 21:00:32,597 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-11-16 21:00:35,555 | INFO | [chan 0] sftp session closed.
+2026-11-16 21:00:35,556 | INFO | ✅ ¡Inyección FTP exitosa para hites (16902 registros)!
+2026-11-16 21:00:35,560 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-17 21:00:00 -03)" executed successfully
+2026-11-17 21:00:00,000 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-18 21:00:00 -03)" (scheduled at 2026-11-17 21:00:00-03:00)
+2026-11-17 21:00:00,002 | INFO | Iniciando RECOLECTOR para 1 días (2026-11-17 al 2026-11-17)...
+2026-11-17 21:00:00,804 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-11-17 21:00:02,967 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-11-17 21:00:07,423 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-11-17 21:00:07,423 | INFO | Sesión iniciada correctamente.
+2026-11-17 21:00:07,423 | INFO | Descargando datos crudos: Día 2026-11-17
+2026-11-17 21:00:28,475 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-11-17.png
+2026-11-17 21:00:28,475 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-11-17 21:00:30,344 | INFO | Día 2026-11-17 guardado en RAW BD (46,928 filas).
+2026-11-17 21:00:30,344 | INFO | Recolector finalizado. 46928 filas procesadas en 30.34s.
+2026-11-17 21:00:30,411 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-11-17 21:00:30,411 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-11-17
+2026-11-17 21:00:30,412 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-11-17 hasta 2026-11-17
+2026-11-17 21:00:30,412 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-11-17 21:00:30,885 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/11_2026...
+2026-11-17 21:00:31,162 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-11-17 21:00:31,811 | INFO | Authentication (password) successful!
+2026-11-17 21:00:32,532 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-11-17 21:00:36,024 | INFO | [chan 0] sftp session closed.
+2026-11-17 21:00:36,025 | INFO | ✅ ¡Inyección FTP exitosa para hites (24560 registros)!
+2026-11-17 21:00:36,031 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-18 21:00:00 -03)" executed successfully
+2026-11-18 21:00:00,078 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-19 21:00:00 -03)" (scheduled at 2026-11-18 21:00:00-03:00)
+2026-11-18 21:00:00,268 | INFO | Iniciando RECOLECTOR para 1 días (2026-11-18 al 2026-11-18)...
+2026-11-18 21:00:01,769 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-11-18 21:00:03,941 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-11-18 21:00:10,671 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-11-18 21:00:10,671 | INFO | Sesión iniciada correctamente.
+2026-11-18 21:00:10,671 | INFO | Descargando datos crudos: Día 2026-11-18
+2026-11-18 21:00:31,336 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-11-18.png
+2026-11-18 21:00:31,336 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-11-18 21:00:36,246 | INFO | Día 2026-11-18 guardado en RAW BD (35,268 filas).
+2026-11-18 21:00:36,246 | INFO | Recolector finalizado. 35268 filas procesadas en 36.14s.
+2026-11-18 21:00:36,319 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-11-18 21:00:36,320 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-11-18
+2026-11-18 21:00:36,323 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-11-18 hasta 2026-11-18
+2026-11-18 21:00:36,324 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-11-18 21:00:36,988 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/11_2026...
+2026-11-18 21:00:37,270 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-11-18 21:00:37,962 | INFO | Authentication (password) successful!
+2026-11-18 21:00:38,707 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-11-18 21:00:42,001 | INFO | [chan 0] sftp session closed.
+2026-11-18 21:00:42,002 | INFO | ✅ ¡Inyección FTP exitosa para hites (22276 registros)!
+2026-11-18 21:00:42,007 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-19 21:00:00 -03)" executed successfully
+2026-11-19 21:00:00,007 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-20 21:00:00 -03)" (scheduled at 2026-11-19 21:00:00-03:00)
+2026-11-19 21:00:00,009 | INFO | Iniciando RECOLECTOR para 1 días (2026-11-19 al 2026-11-19)...
+2026-11-19 21:00:00,239 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-11-19 21:00:02,382 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-11-19 21:00:06,804 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-11-19 21:00:06,805 | INFO | Sesión iniciada correctamente.
+2026-11-19 21:00:06,805 | INFO | Descargando datos crudos: Día 2026-11-19
+2026-11-19 21:00:25,722 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-11-19.png
+2026-11-19 21:00:25,722 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-11-19 21:00:27,025 | INFO | Día 2026-11-19 guardado en RAW BD (38,711 filas).
+2026-11-19 21:00:27,025 | INFO | Recolector finalizado. 38711 filas procesadas en 27.02s.
+2026-11-19 21:00:27,099 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-11-19 21:00:27,099 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-11-19
+2026-11-19 21:00:27,103 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-11-19 hasta 2026-11-19
+2026-11-19 21:00:27,103 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-11-19 21:00:27,501 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/11_2026...
+2026-11-19 21:00:27,790 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-11-19 21:00:28,414 | INFO | Authentication (password) successful!
+2026-11-19 21:00:29,172 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-11-19 21:00:32,521 | INFO | [chan 0] sftp session closed.
+2026-11-19 21:00:32,522 | INFO | ✅ ¡Inyección FTP exitosa para hites (23869 registros)!
+2026-11-19 21:00:32,526 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-20 21:00:00 -03)" executed successfully
+2026-11-20 21:00:00,001 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-21 21:00:00 -03)" (scheduled at 2026-11-20 21:00:00-03:00)
+2026-11-20 21:00:00,003 | INFO | Iniciando RECOLECTOR para 1 días (2026-11-20 al 2026-11-20)...
+2026-11-20 21:00:00,316 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-11-20 21:00:02,455 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-11-20 21:00:09,084 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-11-20 21:00:09,084 | INFO | Sesión iniciada correctamente.
+2026-11-20 21:00:09,084 | INFO | Descargando datos crudos: Día 2026-11-20
+2026-11-20 21:00:29,539 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-11-20.png
+2026-11-20 21:00:29,539 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-11-20 21:00:30,454 | INFO | Día 2026-11-20 guardado en RAW BD (26,797 filas).
+2026-11-20 21:00:30,454 | INFO | Recolector finalizado. 26797 filas procesadas en 30.45s.
+2026-11-20 21:00:30,531 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-11-20 21:00:30,531 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-11-20
+2026-11-20 21:00:30,535 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-11-20 hasta 2026-11-20
+2026-11-20 21:00:30,535 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-11-20 21:00:30,892 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/11_2026...
+2026-11-20 21:00:31,171 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-11-20 21:00:31,840 | INFO | Authentication (password) successful!
+2026-11-20 21:00:32,653 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-11-20 21:00:35,813 | INFO | [chan 0] sftp session closed.
+2026-11-20 21:00:35,813 | INFO | ✅ ¡Inyección FTP exitosa para hites (12249 registros)!
+2026-11-20 21:00:35,817 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-21 21:00:00 -03)" executed successfully
+2026-11-21 21:00:00,001 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-23 21:00:00 -03)" (scheduled at 2026-11-21 21:00:00-03:00)
+2026-11-21 21:00:00,003 | INFO | Iniciando RECOLECTOR para 1 días (2026-11-21 al 2026-11-21)...
+2026-11-21 21:00:00,249 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-11-21 21:00:02,402 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-11-21 21:00:09,059 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-11-21 21:00:09,059 | INFO | Sesión iniciada correctamente.
+2026-11-21 21:00:09,059 | INFO | Descargando datos crudos: Día 2026-11-21
+2026-11-21 21:00:29,676 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-11-21.png
+2026-11-21 21:00:29,676 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-11-21 21:00:31,120 | INFO | Día 2026-11-21 guardado en RAW BD (51,252 filas).
+2026-11-21 21:00:31,120 | INFO | Recolector finalizado. 51252 filas procesadas en 31.12s.
+2026-11-21 21:00:31,199 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-11-21 21:00:31,199 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-11-21
+2026-11-21 21:00:31,202 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-11-21 hasta 2026-11-21
+2026-11-21 21:00:31,202 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-11-21 21:00:31,594 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/11_2026...
+2026-11-21 21:00:31,871 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-11-21 21:00:32,539 | INFO | Authentication (password) successful!
+2026-11-21 21:00:33,378 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-11-21 21:00:36,755 | INFO | [chan 0] sftp session closed.
+2026-11-21 21:00:36,756 | INFO | ✅ ¡Inyección FTP exitosa para hites (23021 registros)!
+2026-11-21 21:00:36,761 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-23 21:00:00 -03)" executed successfully
+2026-11-23 21:00:00,000 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-24 21:00:00 -03)" (scheduled at 2026-11-23 21:00:00-03:00)
+2026-11-23 21:00:00,001 | INFO | Iniciando RECOLECTOR para 1 días (2026-11-23 al 2026-11-23)...
+2026-11-23 21:00:00,231 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-11-23 21:00:02,396 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-11-23 21:00:08,877 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-11-23 21:00:08,877 | INFO | Sesión iniciada correctamente.
+2026-11-23 21:00:08,877 | INFO | Descargando datos crudos: Día 2026-11-23
+2026-11-23 21:00:30,445 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-11-23.png
+2026-11-23 21:00:30,445 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-11-23 21:00:31,658 | INFO | Día 2026-11-23 guardado en RAW BD (37,165 filas).
+2026-11-23 21:00:31,658 | INFO | Recolector finalizado. 37165 filas procesadas en 31.66s.
+2026-11-23 21:00:31,732 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-11-23 21:00:31,732 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-11-23
+2026-11-23 21:00:31,734 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-11-23 hasta 2026-11-23
+2026-11-23 21:00:31,734 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-11-23 21:00:32,058 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/11_2026...
+2026-11-23 21:00:32,314 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-11-23 21:00:32,909 | INFO | Authentication (password) successful!
+2026-11-23 21:00:33,786 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-11-23 21:00:36,689 | INFO | [chan 0] sftp session closed.
+2026-11-23 21:00:36,689 | INFO | ✅ ¡Inyección FTP exitosa para hites (15128 registros)!
+2026-11-23 21:00:36,694 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-24 21:00:00 -03)" executed successfully
+2026-11-24 21:00:00,001 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-25 21:00:00 -03)" (scheduled at 2026-11-24 21:00:00-03:00)
+2026-11-24 21:00:00,004 | INFO | Iniciando RECOLECTOR para 1 días (2026-11-24 al 2026-11-24)...
+2026-11-24 21:00:00,229 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-11-24 21:00:02,363 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-11-24 21:00:08,796 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-11-24 21:00:08,796 | INFO | Sesión iniciada correctamente.
+2026-11-24 21:00:08,796 | INFO | Descargando datos crudos: Día 2026-11-24
+2026-11-24 21:00:29,341 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-11-24.png
+2026-11-24 21:00:29,341 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-11-24 21:00:30,708 | INFO | Día 2026-11-24 guardado en RAW BD (44,412 filas).
+2026-11-24 21:00:30,708 | INFO | Recolector finalizado. 44412 filas procesadas en 30.71s.
+2026-11-24 21:00:30,780 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-11-24 21:00:30,780 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-11-24
+2026-11-24 21:00:30,782 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-11-24 hasta 2026-11-24
+2026-11-24 21:00:30,782 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-11-24 21:00:31,206 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/11_2026...
+2026-11-24 21:00:31,460 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-11-24 21:00:32,058 | INFO | Authentication (password) successful!
+2026-11-24 21:00:32,924 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-11-24 21:00:35,899 | INFO | [chan 0] sftp session closed.
+2026-11-24 21:00:35,899 | INFO | ✅ ¡Inyección FTP exitosa para hites (22029 registros)!
+2026-11-24 21:00:35,905 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-25 21:00:00 -03)" executed successfully
+2026-11-25 21:00:00,001 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-26 21:00:00 -03)" (scheduled at 2026-11-25 21:00:00-03:00)
+2026-11-25 21:00:00,005 | INFO | Iniciando RECOLECTOR para 1 días (2026-11-25 al 2026-11-25)...
+2026-11-25 21:00:00,374 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-11-25 21:00:02,528 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-11-25 21:00:06,947 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-11-25 21:00:06,947 | INFO | Sesión iniciada correctamente.
+2026-11-25 21:00:06,947 | INFO | Descargando datos crudos: Día 2026-11-25
+2026-11-25 21:00:33,223 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-11-25.png
+2026-11-25 21:00:33,223 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-11-25 21:00:34,538 | INFO | Día 2026-11-25 guardado en RAW BD (27,739 filas).
+2026-11-25 21:00:34,538 | INFO | Recolector finalizado. 27739 filas procesadas en 34.54s.
+2026-11-25 21:00:34,611 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-11-25 21:00:34,612 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-11-25
+2026-11-25 21:00:34,614 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-11-25 hasta 2026-11-25
+2026-11-25 21:00:34,614 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-11-25 21:00:34,919 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/11_2026...
+2026-11-25 21:00:35,183 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-11-25 21:00:35,785 | INFO | Authentication (password) successful!
+2026-11-25 21:00:36,620 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-11-25 21:00:38,894 | INFO | [chan 0] sftp session closed.
+2026-11-25 21:00:38,894 | INFO | ✅ ¡Inyección FTP exitosa para hites (7174 registros)!
+2026-11-25 21:00:38,895 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-26 21:00:00 -03)" executed successfully
+2026-11-26 21:00:00,001 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-27 21:00:00 -03)" (scheduled at 2026-11-26 21:00:00-03:00)
+2026-11-26 21:00:00,002 | INFO | Iniciando RECOLECTOR para 1 días (2026-11-26 al 2026-11-26)...
+2026-11-26 21:00:00,233 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-11-26 21:00:02,389 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-11-26 21:00:06,804 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-11-26 21:00:06,804 | INFO | Sesión iniciada correctamente.
+2026-11-26 21:00:06,804 | INFO | Descargando datos crudos: Día 2026-11-26
+2026-11-26 21:00:28,723 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-11-26.png
+2026-11-26 21:00:28,723 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-11-26 21:00:29,868 | INFO | Día 2026-11-26 guardado en RAW BD (22,476 filas).
+2026-11-26 21:00:29,868 | INFO | Recolector finalizado. 22476 filas procesadas en 29.87s.
+2026-11-26 21:00:29,942 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-11-26 21:00:29,942 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-11-26
+2026-11-26 21:00:29,945 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-11-26 hasta 2026-11-26
+2026-11-26 21:00:29,945 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-11-26 21:00:30,244 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/11_2026...
+2026-11-26 21:00:30,502 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-11-26 21:00:31,098 | INFO | Authentication (password) successful!
+2026-11-26 21:00:31,971 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-11-26 21:00:34,659 | INFO | [chan 0] sftp session closed.
+2026-11-26 21:00:34,659 | INFO | ✅ ¡Inyección FTP exitosa para hites (7755 registros)!
+2026-11-26 21:00:34,662 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-27 21:00:00 -03)" executed successfully
+2026-11-27 21:00:00,001 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-28 21:00:00 -03)" (scheduled at 2026-11-27 21:00:00-03:00)
+2026-11-27 21:00:00,028 | INFO | Iniciando RECOLECTOR para 1 días (2026-11-27 al 2026-11-27)...
+2026-11-27 21:00:00,721 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-11-27 21:00:02,880 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-11-27 21:00:09,942 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-11-27 21:00:09,942 | INFO | Sesión iniciada correctamente.
+2026-11-27 21:00:09,942 | INFO | Descargando datos crudos: Día 2026-11-27
+2026-11-27 21:00:30,504 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-11-27.png
+2026-11-27 21:00:30,504 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-11-27 21:00:32,139 | INFO | Día 2026-11-27 guardado en RAW BD (26,466 filas).
+2026-11-27 21:00:32,139 | INFO | Recolector finalizado. 26466 filas procesadas en 32.14s.
+2026-11-27 21:00:32,209 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-11-27 21:00:32,209 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-11-27
+2026-11-27 21:00:32,212 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-11-27 hasta 2026-11-27
+2026-11-27 21:00:32,212 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-11-27 21:00:32,668 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/11_2026...
+2026-11-27 21:00:32,924 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-11-27 21:00:33,519 | INFO | Authentication (password) successful!
+2026-11-27 21:00:34,365 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-11-27 21:00:37,032 | INFO | [chan 0] sftp session closed.
+2026-11-27 21:00:37,032 | INFO | ✅ ¡Inyección FTP exitosa para hites (7211 registros)!
+2026-11-27 21:00:37,035 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-28 21:00:00 -03)" executed successfully
+2026-11-28 21:00:00,001 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-30 21:00:00 -03)" (scheduled at 2026-11-28 21:00:00-03:00)
+2026-11-28 21:00:00,003 | INFO | Iniciando RECOLECTOR para 1 días (2026-11-28 al 2026-11-28)...
+2026-11-28 21:00:00,240 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-11-28 21:00:02,389 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-11-28 21:00:09,468 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-11-28 21:00:09,468 | INFO | Sesión iniciada correctamente.
+2026-11-28 21:00:09,468 | INFO | Descargando datos crudos: Día 2026-11-28
+2026-11-28 21:00:29,098 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-11-28.png
+2026-11-28 21:00:29,098 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-11-28 21:00:29,625 | INFO | Día 2026-11-28 guardado en RAW BD (5,531 filas).
+2026-11-28 21:00:29,625 | INFO | Recolector finalizado. 5531 filas procesadas en 29.62s.
+2026-11-28 21:00:29,691 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-11-28 21:00:29,691 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-11-28
+2026-11-28 21:00:29,694 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-11-28 hasta 2026-11-28
+2026-11-28 21:00:29,694 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-11-28 21:00:29,944 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/11_2026...
+2026-11-28 21:00:30,242 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-11-28 21:00:30,816 | INFO | Authentication (password) successful!
+2026-11-28 21:00:31,712 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-11-28 21:00:33,750 | INFO | [chan 0] sftp session closed.
+2026-11-28 21:00:33,751 | INFO | ✅ ¡Inyección FTP exitosa para hites (647 registros)!
+2026-11-28 21:00:33,751 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-11-30 21:00:00 -03)" executed successfully
+2026-11-30 21:00:00,000 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-12-01 21:00:00 -03)" (scheduled at 2026-11-30 21:00:00-03:00)
+2026-11-30 21:00:00,003 | INFO | Iniciando RECOLECTOR para 1 días (2026-11-30 al 2026-11-30)...
+2026-11-30 21:00:00,255 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-11-30 21:00:02,411 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-11-30 21:00:09,366 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-11-30 21:00:09,366 | INFO | Sesión iniciada correctamente.
+2026-11-30 21:00:09,366 | INFO | Descargando datos crudos: Día 2026-11-30
+2026-11-30 21:00:29,280 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-11-30.png
+2026-11-30 21:00:29,280 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-11-30 21:00:30,148 | INFO | Día 2026-11-30 guardado en RAW BD (16,707 filas).
+2026-11-30 21:00:30,148 | INFO | Recolector finalizado. 16707 filas procesadas en 30.15s.
+2026-11-30 21:00:30,212 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-11-30 21:00:30,212 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-11-30
+2026-11-30 21:00:30,214 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-11-30 hasta 2026-11-30
+2026-11-30 21:00:30,214 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-11-30 21:00:30,612 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/11_2026...
+2026-11-30 21:00:30,868 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-11-30 21:00:31,462 | INFO | Authentication (password) successful!
+2026-11-30 21:00:32,387 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-11-30 21:00:34,746 | INFO | [chan 0] sftp session closed.
+2026-11-30 21:00:34,747 | INFO | ✅ ¡Inyección FTP exitosa para hites (2086 registros)!
+2026-11-30 21:00:34,748 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-12-01 21:00:00 -03)" executed successfully
+2026-12-01 21:00:00,000 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-12-02 21:00:00 -03)" (scheduled at 2026-12-01 21:00:00-03:00)
+2026-12-01 21:00:00,002 | INFO | Iniciando RECOLECTOR para 1 días (2026-12-01 al 2026-12-01)...
+2026-12-01 21:00:00,302 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-12-01 21:00:02,437 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-12-01 21:00:09,381 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-12-01 21:00:09,381 | INFO | Sesión iniciada correctamente.
+2026-12-01 21:00:09,381 | INFO | Descargando datos crudos: Día 2026-12-01
+2026-12-01 21:00:32,620 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-12-01.png
+2026-12-01 21:00:32,621 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-12-01 21:00:33,531 | INFO | Día 2026-12-01 guardado en RAW BD (18,332 filas).
+2026-12-01 21:00:33,531 | INFO | Recolector finalizado. 18332 filas procesadas en 33.53s.
+2026-12-01 21:00:33,593 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-12-01 21:00:33,594 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-12-01
+2026-12-01 21:00:33,597 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-12-01 hasta 2026-12-01
+2026-12-01 21:00:33,597 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-12-01 21:00:33,870 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/12_2026...
+2026-12-01 21:00:34,180 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-12-01 21:00:34,781 | INFO | Authentication (password) successful!
+2026-12-01 21:00:35,300 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-12-01 21:00:37,823 | INFO | [chan 0] sftp session closed.
+2026-12-01 21:00:37,823 | INFO | ✅ ¡Inyección FTP exitosa para hites (909 registros)!
+2026-12-01 21:00:37,824 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-12-02 21:00:00 -03)" executed successfully
+2026-12-02 21:00:00,001 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-12-03 21:00:00 -03)" (scheduled at 2026-12-02 21:00:00-03:00)
+2026-12-02 21:00:00,006 | INFO | Iniciando RECOLECTOR para 1 días (2026-12-02 al 2026-12-02)...
+2026-12-02 21:00:00,376 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-12-02 21:00:03,016 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-12-02 21:00:11,782 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-12-02 21:00:11,782 | INFO | Sesión iniciada correctamente.
+2026-12-02 21:00:11,782 | INFO | Descargando datos crudos: Día 2026-12-02
+2026-12-02 21:00:34,032 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-12-02.png
+2026-12-02 21:00:34,032 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-12-02 21:00:34,693 | INFO | Día 2026-12-02 guardado en RAW BD (11,707 filas).
+2026-12-02 21:00:34,693 | INFO | Recolector finalizado. 11707 filas procesadas en 34.69s.
+2026-12-02 21:00:34,764 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-12-02 21:00:34,764 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-12-02
+2026-12-02 21:00:34,768 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-12-02 hasta 2026-12-02
+2026-12-02 21:00:34,768 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-12-02 21:00:35,029 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/12_2026...
+2026-12-02 21:00:35,329 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-12-02 21:00:35,918 | INFO | Authentication (password) successful!
+2026-12-02 21:00:36,437 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-12-02 21:00:38,561 | INFO | [chan 0] sftp session closed.
+2026-12-02 21:00:38,561 | INFO | ✅ ¡Inyección FTP exitosa para hites (904 registros)!
+2026-12-02 21:00:38,562 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-12-03 21:00:00 -03)" executed successfully
+2026-12-03 21:00:00,088 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-12-04 21:00:00 -03)" (scheduled at 2026-12-03 21:00:00-03:00)
+2026-12-03 21:00:00,271 | INFO | Iniciando RECOLECTOR para 1 días (2026-12-03 al 2026-12-03)...
+2026-12-03 21:00:01,772 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-12-03 21:00:03,911 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-12-03 21:00:08,362 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-12-03 21:00:08,362 | INFO | Sesión iniciada correctamente.
+2026-12-03 21:00:08,362 | INFO | Descargando datos crudos: Día 2026-12-03
+2026-12-03 21:00:28,791 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-12-03.png
+2026-12-03 21:00:28,791 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-12-03 21:00:33,424 | INFO | Día 2026-12-03 guardado en RAW BD (17,319 filas).
+2026-12-03 21:00:33,424 | INFO | Recolector finalizado. 17319 filas procesadas en 33.31s.
+2026-12-03 21:00:33,487 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-12-03 21:00:33,487 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-12-03
+2026-12-03 21:00:33,489 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-12-03 hasta 2026-12-03
+2026-12-03 21:00:33,489 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-12-03 21:00:34,174 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/12_2026...
+2026-12-03 21:00:34,480 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-12-03 21:00:35,095 | INFO | Authentication (password) successful!
+2026-12-03 21:00:35,603 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-12-03 21:00:37,720 | INFO | [chan 0] sftp session closed.
+2026-12-03 21:00:37,724 | INFO | ✅ ¡Inyección FTP exitosa para hites (806 registros)!
+2026-12-03 21:00:37,724 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-12-04 21:00:00 -03)" executed successfully
+2026-12-04 21:00:00,001 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-12-05 21:00:00 -03)" (scheduled at 2026-12-04 21:00:00-03:00)
+2026-12-04 21:00:00,002 | INFO | Iniciando RECOLECTOR para 1 días (2026-12-04 al 2026-12-04)...
+2026-12-04 21:00:00,236 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-12-04 21:00:02,394 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-12-04 21:00:06,878 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-12-04 21:00:06,878 | INFO | Sesión iniciada correctamente.
+2026-12-04 21:00:06,878 | INFO | Descargando datos crudos: Día 2026-12-04
+2026-12-04 21:00:28,910 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-12-04.png
+2026-12-04 21:00:28,910 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-12-04 21:00:29,828 | INFO | Día 2026-12-04 guardado en RAW BD (12,883 filas).
+2026-12-04 21:00:29,828 | INFO | Recolector finalizado. 12883 filas procesadas en 29.83s.
+2026-12-04 21:00:29,900 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-12-04 21:00:29,900 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-12-04
+2026-12-04 21:00:29,905 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-12-04 hasta 2026-12-04
+2026-12-04 21:00:29,905 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-12-04 21:00:30,178 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/12_2026...
+2026-12-04 21:00:30,439 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-12-04 21:00:31,025 | INFO | Authentication (password) successful!
+2026-12-04 21:00:31,540 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-12-04 21:00:33,645 | INFO | [chan 0] sftp session closed.
+2026-12-04 21:00:33,646 | INFO | ✅ ¡Inyección FTP exitosa para hites (820 registros)!
+2026-12-04 21:00:33,646 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-12-05 21:00:00 -03)" executed successfully
+2026-12-05 21:00:00,001 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-12-07 21:00:00 -03)" (scheduled at 2026-12-05 21:00:00-03:00)
+2026-12-05 21:00:00,006 | INFO | Iniciando RECOLECTOR para 1 días (2026-12-05 al 2026-12-05)...
+2026-12-05 21:00:00,259 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-12-05 21:00:02,449 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-12-05 21:00:06,870 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-12-05 21:00:06,870 | INFO | Sesión iniciada correctamente.
+2026-12-05 21:00:06,870 | INFO | Descargando datos crudos: Día 2026-12-05
+2026-12-05 21:00:27,458 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-12-05.png
+2026-12-05 21:00:27,459 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-12-05 21:00:28,712 | INFO | Día 2026-12-05 guardado en RAW BD (20,052 filas).
+2026-12-05 21:00:28,712 | INFO | Recolector finalizado. 20052 filas procesadas en 28.71s.
+2026-12-05 21:00:28,786 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-12-05 21:00:28,786 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-12-05
+2026-12-05 21:00:28,789 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-12-05 hasta 2026-12-05
+2026-12-05 21:00:28,789 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-12-05 21:00:29,049 | INFO | ⚠️ El Motor SQL no arrojó resultados para hites. No se enviará FTP.
+2026-12-05 21:00:29,049 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-12-07 21:00:00 -03)" executed successfully
+2026-12-07 21:00:00,000 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-12-08 21:00:00 -03)" (scheduled at 2026-12-07 21:00:00-03:00)
+2026-12-07 21:00:00,001 | INFO | Iniciando RECOLECTOR para 1 días (2026-12-07 al 2026-12-07)...
+2026-12-07 21:00:00,269 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-12-07 21:00:02,439 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-12-07 21:00:06,869 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-12-07 21:00:06,869 | INFO | Sesión iniciada correctamente.
+2026-12-07 21:00:06,869 | INFO | Descargando datos crudos: Día 2026-12-07
+2026-12-07 21:00:27,012 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-12-07.png
+2026-12-07 21:00:27,012 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-12-07 21:00:28,317 | INFO | Día 2026-12-07 guardado en RAW BD (25,656 filas).
+2026-12-07 21:00:28,317 | INFO | Recolector finalizado. 25656 filas procesadas en 28.32s.
+2026-12-07 21:00:28,388 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-12-07 21:00:28,388 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-12-07
+2026-12-07 21:00:28,391 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-12-07 hasta 2026-12-07
+2026-12-07 21:00:28,391 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-12-07 21:00:28,677 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/12_2026...
+2026-12-07 21:00:28,945 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-12-07 21:00:29,554 | INFO | Authentication (password) successful!
+2026-12-07 21:00:30,105 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-12-07 21:00:32,306 | INFO | [chan 0] sftp session closed.
+2026-12-07 21:00:32,307 | INFO | ✅ ¡Inyección FTP exitosa para hites (766 registros)!
+2026-12-07 21:00:32,307 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-12-08 21:00:00 -03)" executed successfully
+2026-12-08 21:00:00,000 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-12-09 21:00:00 -03)" (scheduled at 2026-12-08 21:00:00-03:00)
+2026-12-08 21:00:00,006 | INFO | Iniciando RECOLECTOR para 1 días (2026-12-08 al 2026-12-08)...
+2026-12-08 21:00:00,372 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-12-08 21:00:02,528 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-12-08 21:00:06,968 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-12-08 21:00:06,968 | INFO | Sesión iniciada correctamente.
+2026-12-08 21:00:06,968 | INFO | Descargando datos crudos: Día 2026-12-08
+2026-12-08 21:00:26,303 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-12-08.png
+2026-12-08 21:00:26,303 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-12-08 21:00:26,306 | INFO | Recolector finalizado. 0 filas procesadas en 26.3s.
+2026-12-08 21:00:26,367 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-12-08 21:00:26,367 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-12-08
+2026-12-08 21:00:26,369 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-12-08 hasta 2026-12-08
+2026-12-08 21:00:26,369 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-12-08 21:00:27,597 | INFO | ⚠️ El Motor SQL no arrojó resultados para hites. No se enviará FTP.
+2026-12-08 21:00:27,597 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-12-09 21:00:00 -03)" executed successfully
+2026-12-09 21:00:00,000 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-12-10 21:00:00 -03)" (scheduled at 2026-12-09 21:00:00-03:00)
+2026-12-09 21:00:00,002 | INFO | Iniciando RECOLECTOR para 1 días (2026-12-09 al 2026-12-09)...
+2026-12-09 21:00:00,249 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-12-09 21:00:02,392 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-12-09 21:00:06,833 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-12-09 21:00:06,833 | INFO | Sesión iniciada correctamente.
+2026-12-09 21:00:06,833 | INFO | Descargando datos crudos: Día 2026-12-09
+2026-12-09 21:00:27,044 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-12-09.png
+2026-12-09 21:00:27,044 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-12-09 21:00:28,361 | INFO | Día 2026-12-09 guardado en RAW BD (22,772 filas).
+2026-12-09 21:00:28,361 | INFO | Recolector finalizado. 22772 filas procesadas en 28.36s.
+2026-12-09 21:00:28,434 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-12-09 21:00:28,434 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-12-09
+2026-12-09 21:00:28,438 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-12-09 hasta 2026-12-09
+2026-12-09 21:00:28,438 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-12-09 21:00:28,819 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/12_2026...
+2026-12-09 21:00:29,222 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-12-09 21:00:29,850 | INFO | Authentication (password) successful!
+2026-12-09 21:00:30,478 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-12-09 21:00:33,452 | INFO | [chan 0] sftp session closed.
+2026-12-09 21:00:33,453 | INFO | ✅ ¡Inyección FTP exitosa para hites (8425 registros)!
+2026-12-09 21:00:33,456 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-12-10 21:00:00 -03)" executed successfully
+2026-12-10 21:00:00,001 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-12-11 21:00:00 -03)" (scheduled at 2026-12-10 21:00:00-03:00)
+2026-12-10 21:00:00,006 | INFO | Iniciando RECOLECTOR para 1 días (2026-12-10 al 2026-12-10)...
+2026-12-10 21:00:00,450 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-12-10 21:00:02,582 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-12-10 21:00:08,543 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-12-10 21:00:08,543 | INFO | Sesión iniciada correctamente.
+2026-12-10 21:00:08,543 | INFO | Descargando datos crudos: Día 2026-12-10
+2026-12-10 21:00:11,842 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-12-10.png
+2026-12-10 21:00:11,842 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-12-10 21:00:12,747 | INFO | Día 2026-12-10 guardado en RAW BD (4,958 filas).
+2026-12-10 21:00:12,747 | INFO | Recolector finalizado. 4958 filas procesadas en 12.74s.
+2026-12-10 21:00:12,816 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-12-10 21:00:12,816 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-12-10
+2026-12-10 21:00:12,820 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-12-10 hasta 2026-12-10
+2026-12-10 21:00:12,820 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-12-10 21:00:13,270 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/12_2026...
+2026-12-10 21:00:13,583 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-12-10 21:00:14,164 | INFO | Authentication (password) successful!
+2026-12-10 21:00:14,775 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-12-10 21:00:16,932 | INFO | [chan 0] sftp session closed.
+2026-12-10 21:00:16,933 | INFO | ✅ ¡Inyección FTP exitosa para hites (1502 registros)!
+2026-12-10 21:00:16,933 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-12-11 21:00:00 -03)" executed successfully
+2026-12-11 21:00:00,001 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-12-12 21:00:00 -03)" (scheduled at 2026-12-11 21:00:00-03:00)
+2026-12-11 21:00:00,008 | INFO | Iniciando RECOLECTOR para 1 días (2026-12-11 al 2026-12-11)...
+2026-12-11 21:00:00,943 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-12-11 21:00:03,110 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-12-11 21:00:10,023 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-12-11 21:00:10,023 | INFO | Sesión iniciada correctamente.
+2026-12-11 21:00:10,023 | INFO | Descargando datos crudos: Día 2026-12-11
+2026-12-11 21:00:14,169 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-12-11.png
+2026-12-11 21:00:14,169 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-12-11 21:00:15,662 | INFO | Día 2026-12-11 guardado en RAW BD (31,715 filas).
+2026-12-11 21:00:15,662 | INFO | Recolector finalizado. 31715 filas procesadas en 15.66s.
+2026-12-11 21:00:15,723 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-12-11 21:00:15,723 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-12-11
+2026-12-11 21:00:15,727 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-12-11 hasta 2026-12-11
+2026-12-11 21:00:15,727 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-12-11 21:00:16,169 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/12_2026...
+2026-12-11 21:00:16,800 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-12-11 21:00:17,403 | INFO | Authentication (password) successful!
+2026-12-11 21:00:17,996 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-12-11 21:00:20,989 | INFO | [chan 0] sftp session closed.
+2026-12-11 21:00:20,990 | INFO | ✅ ¡Inyección FTP exitosa para hites (21694 registros)!
+2026-12-11 21:00:20,993 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-12-12 21:00:00 -03)" executed successfully
+2026-12-12 21:00:00,000 | INFO | Running job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-12-14 21:00:00 -03)" (scheduled at 2026-12-12 21:00:00-03:00)
+2026-12-12 21:00:00,001 | INFO | Iniciando RECOLECTOR para 1 días (2026-12-12 al 2026-12-12)...
+2026-12-12 21:00:00,489 | INFO | Abriendo página de login: https://vicieffectiva.telexpress.cl/sistema_gestion/index.php
+2026-12-12 21:00:02,656 | INFO | 📸 [FOTO TOMADA]: 1_pantalla_antes_login.png
+2026-12-12 21:00:09,560 | INFO | 📸 [FOTO TOMADA]: 2_pantalla_despues_login.png
+2026-12-12 21:00:09,560 | INFO | Sesión iniciada correctamente.
+2026-12-12 21:00:09,560 | INFO | Descargando datos crudos: Día 2026-12-12
+2026-12-12 21:00:13,152 | INFO | 📸 [FOTO TOMADA]: 3_pantalla_descarga_2026-12-12.png
+2026-12-12 21:00:13,152 | INFO | 🕵️‍♂️ [FORENSE] Buscando CSV (Intento 1)...
+2026-12-12 21:00:13,888 | INFO | Día 2026-12-12 guardado en RAW BD (13,371 filas).
+2026-12-12 21:00:13,888 | INFO | Recolector finalizado. 13371 filas procesadas en 13.89s.
+2026-12-12 21:00:13,958 | INFO | Iniciando TAREA DE INYECCIÓN SQL para cliente: HITES
+2026-12-12 21:00:13,958 | INFO | ⏳ [VIAJE EN EL TIEMPO] Procesando y enrutando con fecha base: 2026-12-12
+2026-12-12 21:00:13,961 | INFO | ⚙️ Motor SQL: Aplicando filtro automático desde 2026-12-12 hasta 2026-12-12
+2026-12-12 21:00:13,961 | INFO | ⚙️ Ejecutando Motor SQL de transformación (Código con CTE dinámica)...
+2026-12-12 21:00:15,439 | INFO | 🌐 Inyectando archivo procesado de HITES al FTP en in/gestiones/12_2026...
+2026-12-12 21:00:15,753 | INFO | Connected (version 2.0, client OpenSSH_8.0)
+2026-12-12 21:00:16,355 | INFO | Authentication (password) successful!
+2026-12-12 21:00:16,988 | INFO | [chan 0] Opened sftp connection (server version 3)
+2026-12-12 21:00:19,661 | INFO | [chan 0] sftp session closed.
+2026-12-12 21:00:19,662 | INFO | ✅ ¡Inyección FTP exitosa para hites (7443 registros)!
+2026-12-12 21:00:19,664 | INFO | Job "orquestador_maestro (trigger: cron[day_of_week='fri,mon,tue,thu,wed,sat', hour='21', minute='0'], next run at: 2026-12-14 21:00:00 -03)" executed successfully
+2026-12-14 16:46:27,081 | INFO | 172.19.0.2 - - [14/Dec/2026 16:46:27] "POST /api/login HTTP/1.1" 200 -
+2026-12-14 16:46:27,160 | INFO | 172.19.0.2 - - [14/Dec/2026 16:46:27] "GET /api/layout/hites HTTP/1.1" 200 -
+2026-12-14 16:46:27,166 | INFO | 172.19.0.2 - - [14/Dec/2026 16:46:27] "GET /api/server-time HTTP/1.1" 200 -
+2026-12-14 16:46:27,344 | INFO | 172.19.0.2 - - [14/Dec/2026 16:46:27] "GET /api/config/vicidial HTTP/1.1" 200 -
+2026-12-14 16:46:27,475 | INFO | 172.19.0.2 - - [14/Dec/2026 16:46:27] "[33mGET /api/config/vicidial-admin HTTP/1.1[0m" 404 -
+2026-12-14 16:49:18,342 | INFO | Removed job etl_maestro_hites
+2026-12-14 16:49:18,346 | INFO | Added job "orquestador_maestro" to job store "default"
+2026-12-14 16:49:18,346 | INFO | 172.19.0.2 - - [14/Dec/2026 16:49:18] "POST /api/layout/hites/guardar HTTP/1.1" 200 -
